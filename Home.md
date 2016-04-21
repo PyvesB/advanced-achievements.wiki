@@ -32,7 +32,7 @@ Yes, it's logical as the database is not linked to the configuration file. You m
 
 ### The configuration file is emptied when when I reload the plugin/server!
 
-You most likely violated the YAML syntax. Rules are very strict for any .yml files, please check your syntax using [this checker](yaml-online-parser.appspot.com ).
+You most likely violated the YAML syntax. Rules are very strict for any .yml files, please check your syntax using [this checker](http://yaml-online-parser.appspot.com).
 
 ### Why isn't MySQL working?
 
