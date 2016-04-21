@@ -1,5 +1,3 @@
-# FAQ (Frequently Asked Questions)
-
 _Please read carefully before requesting help or complaining about any issues. Also ensure that you are using the latest version of the plugin, that you have correctly set the permissions and that you have restarted your server if you are having issues._
 
 ### How can I specify the name of a player in command rewards?
