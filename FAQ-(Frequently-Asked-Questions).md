@@ -49,9 +49,9 @@ Advanced Achievements with MySQL has been tested and is used flawlessly by many 
 
 Simply set its name to "" in lang.yml.
 
-### How can I not set any achievements for one category?
+### How can I not set any achievements for one category; why am I getting errors in the console?
 
-Simply set something of the form "Category: {}". You must not delete any main category from the configuration file. 
+Simply set something of the form "Category: {}". You must not delete any main category from the configuration file, or you may get multiple errors in the console (example: NullPointerException). 
 
 ### Why is everything messed up in /aach list GUI?
 
