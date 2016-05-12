@@ -2,7 +2,7 @@ _Please read carefully before requesting help or complaining about any issues. A
 
 ### Can I safely update from a previous version of the plugin?
 
-Yes, the plugin always automatically enforces compatibility with any previous version. Changes are automatically performed on the database and new sections are added to your config.yml. Just replace your old version of the plugin by a newer one, and reload the server. You will normally not loose anything, even though it is recommended to do a quick backup.
+Yes, the plugin always automatically enforces compatibility with any previous version. Changes are automatically performed on the database and new sections are added to your config.yml. Just replace your old version of the plugin by the latest one, and let the server restart (reloads are not supported for upgrades). You will _normally_ not loose anything, even though it is recommended to do a quick backup.
 Nevertheless, if you are coming from a very old version of the plugin, prior to 2.0, you will have to generate a whole new config.yml, or do at least one reload with a plugin version between 2.0 and 2.4.4.
 
 ### How can I specify the name of a player in command rewards?
@@ -36,10 +36,6 @@ Yes, it's logical as the database is not linked to the configuration file. You m
 ### The plugin is not working, even /aach!
 
 Please view the error logs of your server for more information. You most likely violated the YAML syntax. Rules are very strict for any .yml files, please check your syntax using [this checker](http://yaml-online-parser.appspot.com).
-
-### The configuration file is emptied when when I reload the plugin/server!
-
-You most likely violated the YAML syntax. Rules are very strict for any .yml files, please check your syntax using [this checker](http://yaml-online-parser.appspot.com). From version 2.5 onwards, the plugin will simply not load (see above).
 
 ### Why isn't MySQL working?
 
