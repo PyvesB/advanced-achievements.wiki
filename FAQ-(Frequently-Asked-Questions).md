@@ -1,4 +1,4 @@
-_Please read carefully before requesting help or complaining about any issues. Also ensure that you are using the latest version of the plugin, that you have correctly set the permissions and that you have restarted your server if you are having issues._
+_Please read carefully before requesting help or complaining about any issues. Also ensure that you are using the latest version of the plugin (2.5.5), that you have correctly set the permissions and that you have restarted your server if you are having issues._
 
 ### Can I safely update from a previous version of the plugin?
 
