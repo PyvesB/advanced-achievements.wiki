@@ -1,4 +1,4 @@
-The plugin usually automatically enforces compatibility with any previous version. Changes are automatically performed on the database and new sections are added to your config.yml and lang.yml files. Just replace your old version of the plugin by the latest one, and let the server restart (reloads are not recommended for upgrades). There are nevertheless a few  point to bear in mind while upgrading:
+The plugin usually enforces compatibility with any previous version. Changes are automatically performed on the database and new sections are added to your config.yml and lang.yml files. Just replace your old version of the plugin by the latest one, and let the server restart (reloads are not recommended for upgrades). There are nevertheless a few  point to bear in mind while upgrading:
 
 ### Upgrading from a 2.x version
 
