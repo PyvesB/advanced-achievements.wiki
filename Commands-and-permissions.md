@@ -23,3 +23,7 @@
 **/aach reload** - Reload Advanced Achievements' configuration.
 
 **/aach info** - Display various information about the plugin.
+
+## Permissions:
+
+A complete list of permissions with their description can be found [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/src/main/resources/plugin.yml).
