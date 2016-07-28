@@ -14,5 +14,6 @@ Setting up SQLite or MySQL is straightforward as the libraries are included with
 *  Download the latest JDBC driver from [this page](https://jdbc.postgresql.org/download.html). Select JDBC42 if you are running Java 8, JDBC41 if you are running Java 7.
 * Place the .jar on your server, for instance in the lib folder of Bukkit/Spigot.
 * We now have to make sure that the driver is loaded when the server is launched. Include something similar to the following in your server's start script:
+
 `java -cp craftbukkit.jar;lib/postgresql.jar org.bukkit.craftbukkit.Main`
 * Include the information about your PostgreSQL database in the plugin's config file and restart your server.
