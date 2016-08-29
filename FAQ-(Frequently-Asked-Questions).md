@@ -2,7 +2,7 @@ _Please read carefully before requesting help or complaining about any issues. A
 
 # General questions about the configuration
 
-### Name, DisplayName, Goal and Message, what's all this?
+### Name, DisplayName, Goal and Message, what's all this about?
 
 * Name: used by the database, and when you use the /aach delete and /aach check commands. Compulsory.
 * DisplayName: used in books, in the list GUI and when receiving an achievement. If not found, Name will be used.
@@ -53,7 +53,7 @@ You most likely have a string encoding problem; UTF-8 is used by default in Adva
 
 ### Can the dev add support for MCMMO (or any other exotic plugin)?
 
-This has been requested quite a few times, and it will not be added (unless another dev takes care of it). I do not use this plugin, and it would take me days to read the documentation to know what it's about, set it up, test it extensively to figure out what achievement to add, read the API documentation and get a hang of it and finally do the coding. All this for something that most of the active supporters/donators of the plugin and myself wouldn't use.
+This has been requested quite a few times, and it will not be added (unless another dev takes care of it). I do not use this plugin, and it would take me days to read the documentation to know what it's about, set it up, test it extensively to figure out what achievement to add, read the API documentation and get a hang of it and finally do the coding. All this for something that most of the active supporters/donators of the plugin and myself wouldn't use. This is applicable to any other non standard plugin.
 
 ### Why isn't the dev responding to my PMs?
 
