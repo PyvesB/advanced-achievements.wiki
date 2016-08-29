@@ -19,7 +19,7 @@ Simply set its name to "" in lang.yml.
 
 Item IDs are not supported, as they are deprecated and will likely be deleted from the next Minecraft version. Make sure you are using the Material names from [this page](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html); specify the names fully in lower-case. Metadata information is still currently supported for the Places, Crafts and Breaks achievements; for instance log:1 is spruce wood.
 
-### I have been using Advanced Achievements for a while and have set new achievements, why do some players not receive them?
+### I have been using the plugin for a while and have set new achievements, why do some players not receive them?
 
 You must make sure that the achievement you are setting has a threshold higher than the maximum statistic of all players. The plugin acts in a lazy way to boost performance, and only gives an achievement when the exact threshold is met (there are a few exceptions, for instance the Distance and PlayedTime achievements). If you set an achievement for 150 fish caught, but if one of your players has already caught 156 fish, he will NOT receive the new achievement. Nevertheless, feel free to manually edit the statistics in the database. 
 
