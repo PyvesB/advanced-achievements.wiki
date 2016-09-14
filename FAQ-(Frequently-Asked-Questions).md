@@ -21,7 +21,9 @@ Item IDs are not supported, as they are deprecated and will likely be deleted fr
 
 ### I have been using the plugin for a while and have set new achievements, why do some players not receive them?
 
-You must make sure that the achievement you are setting has a threshold higher than the maximum statistic of all players. The plugin acts in a lazy way to boost performance, and only gives an achievement when the exact threshold is met (there are a few exceptions, for instance the *Distance* and *PlayedTime* achievements). If you set an achievement for 150 fish caught, but if one of your players has already caught 156 fish, he will NOT receive the new achievement. Nevertheless, feel free to manually edit the statistics in the database. 
+You must make sure that the achievement you are setting has a threshold higher than the maximum statistic of all players. The plugin acts in a lazy way to boost performance, and gives an achievement when the exact threshold is met in most cases. If you set an achievement for 150 fish caught, but if one of your players has already caught 156 fish, he will NOT receive the new achievement. Nevertheless, feel free to manually edit the statistics in the database.
+
+There are some exceptions to this behaviour. The new achievements for _Distance_, _PlayedTime_, _Crafts _and _MaxLevel _achievements will be received no matter what. You can also freely add new sub-categories in the _Crafts_, _Breaks_, _Kills _or _Places _categories, as the statistics were previsouly not tracked. The same goes if you decide to enable a category that was previously listed in _DisabledCategories_.
 
 ### I have changed the Name parameter of an achievement, why do players who had previously received it no longer have it?
 
