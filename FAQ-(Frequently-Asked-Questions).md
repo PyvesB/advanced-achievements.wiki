@@ -1,4 +1,4 @@
-_Please read carefully before requesting help or complaining about any issues. Also ensure that you are using the latest version of the plugin (3.0.5), that you have read the other parts of the documentation, that you have correctly set the permissions and that you have restarted your server if you are having issues._
+_Please read carefully before requesting help or complaining about any issues. Also ensure that you are using the latest version of the plugin (4.0), that you have read the other parts of the documentation, that you have correctly set the permissions and that you have restarted your server if you are having issues._
 
 # General questions about the configuration
 
@@ -23,7 +23,7 @@ Item IDs are not supported, as they are deprecated and will likely be deleted fr
 
 You must make sure that the achievement you are setting has a threshold higher than the maximum statistic of all players. The plugin acts in a lazy way to boost performance, and gives an achievement when the exact threshold is met in most cases. If you set an achievement for 150 fish caught, but if one of your players has already caught 156 fish, he will NOT receive the new achievement. Nevertheless, feel free to manually edit the statistics in the database.
 
-There are some exceptions to this behaviour. The new achievements for _Distance_, _PlayedTime_, _Crafts_ and _MaxLevel_ achievements will be received no matter what. You can also freely add new sub-categories in the _Crafts_, _Breaks_, _Kills_ or _Places_ categories, as the statistics were previsouly not tracked. The same goes if you decide to enable a category that was previously listed in _DisabledCategories_.
+There are some exceptions to this behaviour. The new achievements for _Distance_ and _PlayedTime_ achievements will be received no matter what. You can also freely add new sub-categories in the _Crafts_, _Breaks_, _Kills_ or _Places_, _PlayerCommands_ categories, as the statistics were previously not tracked. The same goes if you decide to enable a category that was previously listed in _DisabledCategories_.
 
 ### I have changed the Name parameter of an achievement, why do players who had previously received it no longer have it?
 
