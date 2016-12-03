@@ -5,7 +5,7 @@ Setting up the plugin is pretty straightforward. We recommend doing this procedu
 * Download Advanced Achievements from Bukkit or Spigot. If you are running an old Minecraft version (1.7.9/1.7.10) refer to the section below.
 * Put the plugin in your _plugins_ folder and reload/restart the server.
 * Edit the generated *config.yml* file (you can find the default [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/src/main/resources/config.yml)), tune the plugin as you wish and create your achievements! Please do read the comments in the header of the configuration file, and the other pages of the wiki.
-* If you want to use the _PetMasterGive_ and _PetMasterReceive_ achievements, you must download the **PetMaster** plugin and put it in your _plugins_ folder as well.
+* If you want to use the _PetMasterGive_ and _PetMasterReceive_ achievement categories, you must download the **PetMaster** plugin and put it in your _plugins_ folder as well. You can also choose to disabled these two categories.
 * Configure permissions if you want to change default behaviour and optionally edit *lang.yml* file. A bunch of more or less complete translations for 9 different languages can be found [here](https://github.com/PyvesB/AdvancedAchievements/tree/master/src/main/resources).
 * Reload/restart the server another time. You're done setting up Advanced Achievements!
 
