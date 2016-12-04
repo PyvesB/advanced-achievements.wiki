@@ -12,4 +12,4 @@ If you want to use PostgreSQL, you will have to add the new config parameters in
 
 ### Upgrading from a version prior to 2.5.2
 
-You should generate a whole new config.yml and lang.yml, in order to get all the new fields that were added in the newer versions.
+You should generate a whole new config.yml and lang.yml with the latest plugin version, in order to get all the new fields that were added in the newer versions.
