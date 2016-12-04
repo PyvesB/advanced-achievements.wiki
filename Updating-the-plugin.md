@@ -4,7 +4,7 @@ The plugin usually enforces compatibility with any previous version. Changes are
 
 When new categories are added to the plugin, they are also automatically added to the _DisabledCategories_ list during the upgrade. Don't forget to remove them from the list once you're done creating the corresponding achievements!
 
-### Upgrading from 2.5.2 to 3.0.5 versions
+### Upgrading from a version between 2.5.2 and 2.5.6
 
 Do a backup of you database before upgrading. Since version 3.0, although there is a new separation between Name and DisplayName, you should not change any of your achievement Name parameters, as these are the ones currently used in your database. You can use more database-friendly Name parameters for new achievements you create.
 
