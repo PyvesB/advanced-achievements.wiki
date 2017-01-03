@@ -1,4 +1,4 @@
-_Please read carefully before requesting help or complaining about any issues. Also ensure that you are using the latest version of the plugin (4.0), that you have read the other parts of the documentation, that you have correctly set the permissions and that you have restarted your server if you are having issues._
+_Please read carefully before requesting help or complaining about any issues. Also ensure that you are using the latest version of the plugin (4.1.1), that you have read the other parts of the documentation, that you have correctly set the permissions and that you have restarted your server if you are having issues._
 
 # General questions about the configuration
 
