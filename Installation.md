@@ -7,7 +7,7 @@ Setting up the plugin is pretty straightforward. We recommend doing this procedu
 * Edit the generated *config.yml* file (you can find the default [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/src/main/resources/config.yml)), tune the plugin as you wish and create your achievements! Please do read the comments in the header of the configuration file, and the other pages of the wiki.
 * If you want to use the _PetMasterGive_ and _PetMasterReceive_ achievement categories, you must download the **Pet Master** plugin and put it in your _plugins_ folder as well. You can also choose to disable these two categories.
 * Configure permissions if you want to change default behaviour and optionally edit *lang.yml* file. A bunch of more or less complete translations for 9 different languages can be found [here](https://github.com/PyvesB/AdvancedAchievements/tree/master/src/main/resources).
-* Reload/restart the server another time. You're done setting up Advanced Achievements!
+* Restart the server another time. You're done setting up Advanced Achievements!
 
 ## Using PostgreSQL
 
