@@ -1,12 +1,12 @@
 ## Installing the plugin
 
-Setting up the plugin is pretty straightforward. We recommend doing this procedure on a test server first (or on your personal computer) and then upload the files generated on your main servers, to prevent users from getting achievements while you're still setting the plugin up.
+Setting up the plugin is pretty straightforward. It is recommended to do this procedure on a test server first (or on your personal computer) and then upload the files generated on your main servers, to prevent users from getting achievements while you're still setting the plugin up.
 
 * Download Advanced Achievements from Bukkit or Spigot. If you are running an old Minecraft version (1.7.9/1.7.10) refer to the section below.
 * Put the plugin in your _plugins_ folder and restart the server.
 * Edit the generated *config.yml* file (you can find the default [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/src/main/resources/config.yml)), tune the plugin as you wish and create your achievements! Please do read the comments in the header of the configuration file, and the other pages of the wiki.
 * If you want to use the _PetMasterGive_ and _PetMasterReceive_ achievement categories, you must download the [Pet Master](https://github.com/PyvesB/PetMaster) plugin and put it in your _plugins_ folder as well. You can also choose to disable these two categories by adding them to the _DisabledCategories_ list.
-* Configure permissions if you want to change default behaviour and optionally edit *lang.yml* file. A bunch of more or less complete translations for 12 different languages can be found [here](https://github.com/PyvesB/AdvancedAchievements/tree/master/src/main/resources).
+* Configure permissions if you want to change default behaviour and optionally edit *lang.yml* file. A bunch of more or less up-to-date translations for 12 different languages can be found [here](https://github.com/PyvesB/AdvancedAchievements/tree/master/src/main/resources).
 * Restart the server another time. You're done setting up Advanced Achievements!
 
 ## Using PostgreSQL
