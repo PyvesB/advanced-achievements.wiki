@@ -1,3 +1,5 @@
+### General procedure
+
 The plugin usually enforces compatibility with any previous version. Changes are automatically performed to the database and new parameters are added at the end of your _config.yml_ and _lang.yml_ files. Just replace your old version of the plugin by the latest one, and let the server restart (reloads are not recommended for upgrades). There are nevertheless a few point to bear in mind while upgrading:
 
 ### Upgrading to a version with new categories
