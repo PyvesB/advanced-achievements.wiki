@@ -1,4 +1,4 @@
-### Installing the plugin
+### General procedure
 
 Setting up the plugin is pretty straightforward. It is recommended to do this procedure on a test server first (or on your personal computer) and then upload the files generated on your main servers, to prevent users from getting achievements while you're still setting the plugin up.
 
