@@ -1,5 +1,4 @@
-## Commands:
-
+### Commands
 
 | Command | Description  |
 |:-------------:| :-----|
@@ -16,6 +15,6 @@
 |**/aach reload** | Reload most of the plugin's configuration options. |
 |**/aach info** | Display various information about the plugin. |
 
-## Permissions:
+### Permissions
 
 A complete list of permissions with their description can be found [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/src/main/resources/plugin.yml).
