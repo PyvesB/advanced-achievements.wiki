@@ -1,4 +1,4 @@
-## Installing the plugin
+### Installing the plugin
 
 Setting up the plugin is pretty straightforward. It is recommended to do this procedure on a test server first (or on your personal computer) and then upload the files generated on your main servers, to prevent users from getting achievements while you're still setting the plugin up.
 
@@ -9,7 +9,7 @@ Setting up the plugin is pretty straightforward. It is recommended to do this pr
 * Configure permissions if you want to change default behaviour and optionally edit *lang.yml* file. A bunch of more or less up-to-date translations for 12 different languages can be found [here](https://github.com/PyvesB/AdvancedAchievements/tree/master/src/main/resources).
 * Restart the server another time. You're done setting up Advanced Achievements!
 
-## Using PostgreSQL
+### Using PostgreSQL
 
 Setting up SQLite or MySQL is straightforward as the libraries are included with Bukkit/Spigot, but PostgreSQL is a bit more tricky. Please bear in mind that only PostgreSQL 9.5 or more recent versions are supported.
 
@@ -20,7 +20,7 @@ Setting up SQLite or MySQL is straightforward as the libraries are included with
 `java -cp craftbukkit.jar;lib/postgresql.jar org.bukkit.craftbukkit.Main`
 * Include the login information about your PostgreSQL database in the plugin's config file and restart your server.
 
-## Compiling the plugin for Minecraft 1.7.9/1.7.10
+### Compiling the plugin for Minecraft 1.7.9/1.7.10
 
 The compiled version of Advanced Achievements you can find on Bukkit or Spigot is not compatible with the old Minecraft 1.7.9/1.7.10 versions. Nevertheless you can build your own compatible version:
 
