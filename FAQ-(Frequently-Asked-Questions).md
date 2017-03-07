@@ -49,11 +49,11 @@ If you don't want the obfuscation effect, set _ObfuscateNotReceived_ to false in
 
 #### Why can players get items out of the /aach list GUI?
 
-You most likely have a string encoding problem; UTF-8 is used by default in Advanced Achievements. Check the _list-gui-title _in your *lang.yml* file.
+You most likely have a string encoding problem; UTF-8 is used by default in Advanced Achievements. Check the _list-gui-title_ in your *lang.yml* file.
 
 # Other
 
-#### Can the dev add support for MCMMO (or any other exotic plugin)?
+#### Can the dev add support for MCMMO, MythicMobs or any other exotic plugin?
 
 This has been requested quite a few times, and it will not be added (unless another dev takes care of it). I do not use this plugin, and it would take me days to read the documentation to know what it's about, set it up, test it extensively to figure out what achievement categories to add, read the API documentation and get a hang of it, and finally do the coding. All this for something that most of the active supporters/donators of the plugin and myself wouldn't use. This is applicable to any other non standard plugin.
 
