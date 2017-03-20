@@ -14,7 +14,7 @@
 |**???** | true | A small easter egg command. |
 |**/aach give _ach name_** | op | Gives the achievement _ach_ to the player _name_. Only achievements in the *Commands* category may be used. Player must be online. |
 |**/aach check _ach name_** | op | Checks if player _name_ has received achievement _ach_ (use full *Name* parameter specified in configuration). Player must be online. |
-|**/aach delete _ach name_** | op | Deletes the achievement _ach_ from the player _name_ (use full *Name* parameter specified in configuration). Player must be online. |
+|**/aach delete _ach name_** | op | Deletes the achievement _ach_ from the player _name_ (use full *Name* parameter specified in configuration). Does not reset the corresponding database statistic, so think wisely before using it. Player must be online. |
 |**/aach reload** | op | Reloads most of the plugin's configuration options. |
 
 ### Permissions
