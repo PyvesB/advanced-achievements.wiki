@@ -27,7 +27,6 @@ The compiled version of Advanced Achievements you can find on Bukkit or Spigot i
 * Clone or fork the repository by following the instructions given on the [home page](https://github.com/PyvesB/AdvancedAchievements).
 * Replace the contents of the pom.xml file by [this version](https://gist.github.com/PyvesB/994b1c5944677d6a9be27647bec01e95). Be sure to edit the *\<version>* tag.
 * In *ListCommand.java* and *ListGUIListener.java*, replace *Material.BARRIER* by any other material that existed in Minecraft 1.7 and that isn't yet used in the GUI (for instance *Material.OBSIDIAN*).
-* In *ListCommand.java* and *ListGUIListener.java*, replace *Material.BARRIER* by any other material that existed in Minecraft 1.7 and that isn't yet used in the GUI (for instance *Material.OBSIDIAN*).
 * Compile your custom version. 
 * In config.yml, set *TitleScreen* to false and *RestrictSpectator* to false.
 * Enjoy, you should have a perfectly functional version for Minecraft 1.7.9/1.7.10!
