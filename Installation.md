@@ -12,6 +12,8 @@ Setting up the plugin is pretty straightforward and does not require any specifi
 * Configure permissions if you want to change default behaviour of Advanced Achievements.
 * Restart the server. You're done setting up Advanced Achievements!
 
+***
+
 ### Compiling the plugin for Minecraft 1.7.9/1.7.10
 
 The compiled version of Advanced Achievements you can find on Bukkit or Spigot is not compatible with the old Minecraft 1.7.9/1.7.10 versions. Nevertheless you can build your own compatible version!
@@ -22,6 +24,8 @@ The compiled version of Advanced Achievements you can find on Bukkit or Spigot i
 * Compile your custom version. 
 * In _config.yml_, set `TitleScreen` and `RestrictSpectator` to false.
 * Enjoy your own functional version for Minecraft 1.7.9/1.7.10!
+
+***
 
 ### Using PostgreSQL
 
