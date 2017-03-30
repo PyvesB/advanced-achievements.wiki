@@ -20,6 +20,7 @@ if (Bukkit.getPluginManager().isPluginEnabled("AdvancedAchievements")) {
 ````
 * Use your `AdvancedAchievementsAPI` object as you wish! The interface with commented method signatures is available [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/src/main/java/com/hm/achievement/api/AdvancedAchievementsAPI.java).
 
+***
 
 ### Implementing new categories
 
@@ -34,6 +35,8 @@ Adding simple categories is rather straightforward and does not require advanced
 * Add your achievements for this new category in _config.yml_. You're done!
 
 If you're happy with what you've done, why not contribute and open a pull request?
+
+***
 
 ### Listening to achievement events
 
