@@ -2,21 +2,21 @@
 
 | Command | Default Permission | Description  |
 |:-------------:| :-----: | :-----|
-|**/aach** or **/aach help** | none | Displays Advanced Achievements' help. |
+|**/aach** or **/aach help** | none | Displays Advanced Achievements's help. You can hover or click on the commands. |
 |**/aach info** | none | Displays various information about the plugin. |
-|**/aach book** | true | Creates a book listing the achievements of the player. Chronological or reverse ordering of achievements (_BookChronologicalOrder_ parameter in configuration). |
-|**/aach stats** | true | Displays number of achievements the player has received and total amount available. Special effect and sound if player has all the achievements. |
-|**/aach list** | true | Displays a GUI containing all the achievements and the current progress for each one. |
-|**/aach top** | true | Displays personal and global ranking. |
-|**/aach week** | true | Displays weekly ranking. |
-|**/aach month** | true | Displays monthly ranking. |
-|**/aach toggle** | true | Overrides the _ChatNotify_ configuration parameter on a per player basis. |
+|**/aach book** | true | Creates a book listing the achievements of the player. Chronological or reverse ordering of achievements can be toggled with the `BookChronologicalOrder` parameter in _config.yml_. |
+|**/aach stats** | true | Displays the number of achievements the player has received and the total amount available. Special effect and sound if player has all the achievements. |
+|**/aach list** | true | Displays a GUI containing all the achievements and the current progress for each one. Many customisation options in _config.yml_ and _gui.yml_.|
+|**/aach top** | true | Displays global rankings. Set the list length with the `TopList` parameter in _config.yml_. Special effect and sound if player is in the top list. |
+|**/aach week** | true | Displays weekly rankings. Set the list length with the `TopList` parameter in _config.yml_. Special effect and sound if player has all the achievements.|
+|**/aach month** | true | Displays monthly rankings. Set the list length with the `TopList` parameter in _config.yml_. Special effect and sound if player has all the achievements.|
+|**/aach toggle** | true | Overrides the `ChatNotify` _config.yml_ parameter on a per player basis. |
 |**???** | true | A small easter egg command. |
-|**/aach give _ach name_** | op | Gives the achievement _ach_ to the player _name_. Only achievements in the *Commands* category may be used. Player must be online. Supports TAB auto-completion for _ach_ and _name_. |
-|**/aach check _ach name_** | op | Checks if player _name_ has received achievement _ach_ (use full *Name* parameter specified in configuration). Player must be online. Supports TAB auto-completion for _ach_ and _name_. |
-|**/aach delete _ach name_** | op | Deletes the achievement _ach_ from the player _name_ (use full *Name* parameter specified in configuration). Does not reset the corresponding database statistic. Player must be online. Supports TAB auto-completion for _ach_ and _name_. |
-|**/aach reset _cat name_** | op | Deletes the statistics for achievement category _cat_ and player _name_ (use full category name as specified in configuration). Does not reset the corresponding achievements from the same category. For achievement with sub-categories (_Places_, _Crafts_, _Kills_ and _Breaks_), all statistics for all sub-categories are reset. Player must be online. Player must be online. Supports TAB auto-completion for _cat_ and _name_. |
-|**/aach reload** | op | Reloads most of the plugin's configuration options. |
+|**/aach give _ach name_** | op | Gives the achievement _ach_ to the player _name_. Only achievements in the `Commands` category may be used. Player must be online. Supports TAB auto-completion for _ach_ and _name_. |
+|**/aach check _ach name_** | op | Checks if player _name_ has received achievement _ach_ (use full `Name` parameter specified in _config.yml_). Player must be online. Supports TAB auto-completion for _ach_ and _name_. |
+|**/aach delete _ach name_** | op | Deletes the achievement _ach_ from the player _name_ (use full `Name` parameter specified in _config.yml_). Does not reset the corresponding database statistic. Player must be online. Supports TAB auto-completion for _ach_ and _name_. |
+|**/aach reset _cat name_** | op | Deletes the statistics for achievement category _cat_ and player _name_ (use full category name as specified in configuration). Does not reset the corresponding achievements from the same category. For achievement with sub-categories (`Places`, `Crafts`, `Kills` and `Breaks`), all statistics for all sub-categories are reset. Player must be online. Player must be online. Supports TAB auto-completion for _cat_ and _name_. |
+|**/aach reload** | op | Reloads most of the plugin's configuration options. Verify the information in config.yml to get the parameters that are not covered by this command. |
 
 ### Permissions
 
