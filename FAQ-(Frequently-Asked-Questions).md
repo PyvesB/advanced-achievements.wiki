@@ -17,7 +17,7 @@ Simply set its name to "" in lang.yml. This will not disable the achievement at 
 
 #### Why don't the items I specify for the achievements or rewards work?
 
-Item IDs are not supported, as they are deprecated and will likely be deleted from a future Minecraft version. Make sure you are using the Material names from [this page](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html); specify the names fully in lower-case. Metadata information is still currently supported for the _Places_, _Crafts_ and _Breaks_ achievements; for instance _log:1_ is spruce wood.
+Item IDs are not supported, as they are deprecated and will likely be deleted from a future Minecraft version. Make sure you are using the Material names from [this page](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html); specify the names fully in lower-case. Metadata information is nevertheless supported for the _Places_, _Crafts_ and _Breaks_ achievements; for instance _log:1_ is spruce wood.
 
 #### I have been using the plugin for a while and have set new achievements, why do some players not receive them?
 
