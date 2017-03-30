@@ -4,9 +4,13 @@ The plugin ensures compatibility with previous versions. Changes are automatical
 
 To be on the safe side, it is recommended to do a backup of the plugin's files and database before upgrading, even though loss of data has never been reported so far. 
 
+***
+
 ### Upgrading to a version with new categories
 
 When new achievement categories are added to the plugin (for instance `PlayerCommands`), they are also automatically added to the `DisabledCategories` list during the upgrade. Don't forget to remove them from the list once you're done creating the corresponding achievements!
+
+***
 
 ### Upgrading from a version older than 2.5.2
 
