@@ -6,7 +6,7 @@ Setting up the plugin is pretty straightforward and does not require any specifi
 
 * Download Advanced Achievements from [Bukkit](https://dev.bukkit.org/projects/advanced-achievements) or [Spigot](https://www.spigotmc.org/resources/authors/darkpyves.51327/), put the plugin in your _plugins_ folder and restart the server. 
 * Edit the generated *config.yml* (default [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/src/main/resources/config.yml)), *gui.yml* (default [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/src/main/resources/gui.yml)) and lang.yml (many translations available [here](https://github.com/PyvesB/AdvancedAchievements/tree/master/src/main/resources)). Please do read the comments in the header of each configuration file, as well as the other pages of this Wiki. Tune the plugin as you wish and be creative when adding achievements!
-* Make sure you got the YAML syntax right by pasting your configuration files [here](http://yaml-online-parser.appspot.com/).
+* Make sure your YAML syntax is right by pasting your configuration files [here](http://yaml-online-parser.appspot.com/).
 * To use the `PetMasterGive` and `PetMasterReceive` achievement categories, you must download the [Pet Master](https://github.com/PyvesB/PetMaster) plugin and put it in your _plugins_ folder. You can also choose to disable these two categories by adding them to the `DisabledCategories` list.
 * If you have [BungeeTabListPlus](https://www.spigotmc.org/resources/bungeetablistplus.313/) installed on your server, you can use the `achievement_count` placeholder in your tab list.
 * Configure permissions if you want to change default behaviour of Advanced Achievements.
