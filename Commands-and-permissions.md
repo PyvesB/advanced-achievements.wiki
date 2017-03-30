@@ -18,6 +18,8 @@
 |**/aach reset _cat name_** | op | Deletes the statistics for achievement category _cat_ and player _name_ (use full category name as specified in configuration). Does not reset the corresponding achievements from the same category. For achievement with sub-categories (`Places`, `Crafts`, `Kills` and `Breaks`), all statistics for all sub-categories are reset. Player must be online. Player must be online. Supports TAB auto-completion for _cat_ and _name_. |
 |**/aach reload** | op | Reloads most of the plugin's configuration options. Verify the information in _config.yml_ to get the parameters that are not covered by this command. |
 
+***
+
 ### Permissions
 
 A complete list of permissions with their description can be found [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/src/main/resources/plugin.yml).
