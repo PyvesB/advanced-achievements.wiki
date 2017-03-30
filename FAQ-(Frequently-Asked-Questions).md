@@ -1,6 +1,8 @@
 _Please read carefully before requesting help or complaining about any issues. Also ensure that you are using the latest version of the plugin, that you have read the other parts of the documentation, that you have correctly set the permissions and that you have fully restarted your server._
 
-### General questions about the configuration
+***
+
+## General questions about the configuration
 
 #### 1. Name, DisplayName, Goal and Message, what's all this about?
 
@@ -15,7 +17,7 @@ Simply set its name to "" in _lang.yml_. This will not disable the achievement a
 
 ***
 
-### Issues
+## Issues
 
 #### 3. Why do the items I specify for the achievements or rewards not work?
 
@@ -53,7 +55,7 @@ You most likely have a string encoding problem; UTF-8 is used by default in Adva
 
 ***
 
-# Other
+## Other
 
 #### 10. Can the dev add support for MCMMO, MythicMobs or any other exotic plugin?
 
