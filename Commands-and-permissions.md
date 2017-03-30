@@ -12,9 +12,10 @@
 |**/aach month** | true | Displays monthly ranking. |
 |**/aach toggle** | true | Overrides the _ChatNotify_ configuration parameter on a per player basis. |
 |**???** | true | A small easter egg command. |
-|**/aach give _ach name_** | op | Gives the achievement _ach_ to the player _name_. Only achievements in the *Commands* category may be used. Player must be online. |
-|**/aach check _ach name_** | op | Checks if player _name_ has received achievement _ach_ (use full *Name* parameter specified in configuration). Player must be online. |
-|**/aach delete _ach name_** | op | Deletes the achievement _ach_ from the player _name_ (use full *Name* parameter specified in configuration). Does not reset the corresponding database statistic, so think wisely before using it. Player must be online. |
+|**/aach give _ach name_** | op | Gives the achievement _ach_ to the player _name_. Only achievements in the *Commands* category may be used. Player must be online. Supports TAB auto-completion for _ach_ and _name_. |
+|**/aach check _ach name_** | op | Checks if player _name_ has received achievement _ach_ (use full *Name* parameter specified in configuration). Player must be online. Supports TAB auto-completion for _ach_ and _name_. |
+|**/aach delete _ach name_** | op | Deletes the achievement _ach_ from the player _name_ (use full *Name* parameter specified in configuration). Does not reset the corresponding database statistic. Player must be online. Supports TAB auto-completion for _ach_ and _name_. |
+|**/aach reset _cat name_** | op | Deletes the statistics for achievement category _cat_ and player _name_ (use full category name as specified in configuration). Does not reset the corresponding achievements from the same category. For achievement with sub-categories (_Places_, _Crafts_, _Kills_ and _Breaks_), all statistics for all sub-categories are reset. Player must be online. Player must be online. Supports TAB auto-completion for _cat_ and _name_. |
 |**/aach reload** | op | Reloads most of the plugin's configuration options. |
 
 ### Permissions
