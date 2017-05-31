@@ -11,6 +11,7 @@ Setting up the plugin is pretty straightforward and does not require any specifi
 * If you have [BungeeTabListPlus](https://www.spigotmc.org/resources/bungeetablistplus.313/) installed on your server, you can use the `achievement_count` placeholder in your tab list.
 * Configure permissions if you want to change default behaviour of Advanced Achievements.
 * Restart the server. You're done setting up Advanced Achievements!
+* If running Minecraft 1.12, you can run the _/aach generate_ command to generate a Minecraft advancement for every achievement you have defined!
 
 ***
 
