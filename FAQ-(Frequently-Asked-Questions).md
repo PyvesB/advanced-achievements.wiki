@@ -43,7 +43,7 @@ For information about how to set up PostgreSQL, please visit the Installation se
 
 Please view the error logs of your server for more information. You may have violated the YAML syntax. Rules are very strict for *.yml* files, please check your syntax using [this checker](http://yaml-online-parser.appspot.com).
 
-Also, you must not delete any top level parameters from the configuration file, or you may get spammed by errors in the console (example: `NullPointerException`). If you haven't altered the config, please open an issue.
+Also, you must not delete any top level parameters from the configuration file, or you may get spammed by errors in the console (example: `NullPointerException`). If you want to disable a category, add it to the `DisabledCategories` list and set the category to `{}`. If you haven't altered the config, please open an issue.
 
 #### 8. Why is everything messed up in /aach list GUI?
 
