@@ -27,7 +27,7 @@ Item IDs are not supported, as they are deprecated and will likely be deleted fr
 
 You must make sure that the new achievements you are setting have a threshold higher than the maximum statistic of all players. The plugin gives an achievement when the exact threshold is met in most cases. If you set an achievement for 150 fish caught, but if one of your players has already caught 156 fish, he will NOT receive the new achievement. An alternative consists in editing the statistics in the database (in this case bringing down the player to 149 caught fish), or resetting the statistic for that player using `/aach reset`.
 
-There are some exceptions to this behaviour. The new achievements for `Distance` and `PlayedTime` categories will be received no matter what. You can also freely add new sub-categories in the `Crafts`, `Breaks`, `Kills`, `Places` or `PlayerCommands` categories, as the statistics for those new sub-categories were previously not tracked. This is also true if you decide to enable a category that was previously listed in `DisabledCategories`.
+There are some exceptions to this behaviour. The new achievements for `Distance` and `PlayedTime` categories will be received no matter what. You can also freely add new sub-categories in the `Crafts`, `Breaks`, `Kills`, `Places` `Breeding` or `PlayerCommands` categories, as the statistics for those new sub-categories were previously not tracked. This is also true if you decide to enable a category that was previously listed in `DisabledCategories`.
 
 #### 5. I have changed the Name parameter of an achievement, why do players who had previously received it no longer have it?
 
