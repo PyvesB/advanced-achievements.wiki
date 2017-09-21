@@ -17,7 +17,7 @@
 |**/aach check _ach name_** | op | Checks if player _name_ has received achievement _ach_ (use full `Name` parameter specified in _config.yml_, including colours if any). Player must be online. Supports TAB auto-completion for _ach_ and _name_. |
 |**/aach delete _ach name_** | op | Deletes the achievement _ach_ from the player _name_ (use full `Name` parameter specified in _config.yml_, including colours if any). Does not reset the corresponding database statistic. Player must be online. Supports TAB auto-completion for _ach_ and _name_. |
 |**/aach reset _cat name_** | op | Deletes the statistics for achievement category _cat_ and player _name_ (use full category name as specified in configuration). Does not reset the corresponding achievements from the same category. For achievement with sub-categories (`Places`, `Crafts`, `Kills` and `Breaks`), all statistics for all sub-categories are reset. Player must be online. Player must be online. Supports TAB auto-completion for _cat_ and _name_. |
-|**/aach reload** | op | Reloads most of the plugin's configuration options. Verify the information in _config.yml_ to get the parameters that are not covered by this command. |
+|**/aach reload** | op | Reloads most of the plugin's configuration options. Some parameters are not covered by this command, please verify the information and comments in _config.yml_. |
 
 ***
 
