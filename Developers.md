@@ -87,7 +87,7 @@ public class PlayerAdvancedAchievementListener implements Listener {
 	}
 }
 ````
-* Make sure you add some to verify that Advanced Achievements is running with a minimum version of 5.0, and register the listener to your plugin. For instance in your main plugin class:
+* Make sure you add some code to verify that Advanced Achievements is running with a minimum version of 5.0, and register the listener to your plugin. For instance in your main plugin class:
 ````java
 ...
 if (Bukkit.getPluginManager().isPluginEnabled("AdvancedAchievements")) {
