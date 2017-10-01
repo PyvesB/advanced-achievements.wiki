@@ -45,7 +45,7 @@ Please view the error logs of your server for more information. You may have vio
 
 Also, you must not delete any top level parameters from the configuration file, or you may get spammed by errors in the console (example: `NullPointerException`). If you want to disable a category, add it to the `DisabledCategories` list and set the category to `{}`. If you haven't altered the config, please open an issue.
 
-#### 8. Why is everything messed up in /aach list GUI?
+#### 8. Why is everything messed up in the /aach list GUI?
 
 If you don't want the obfuscation effect, set `ObfuscateNotReceived` to false in the configuration. Also, use `F3 + H` when playing to hide the objects extra information.
 
@@ -53,14 +53,18 @@ If you don't want the obfuscation effect, set `ObfuscateNotReceived` to false in
 
 You most likely have a string encoding problem; UTF-8 is used by default in Advanced Achievements. Check the `list-gui-title` parameter in your *lang.yml* file.
 
+#### 10. Why are achievement descriptions greyed out in the /aach list GUI?
+
+When an achievement has not yet been received, the plugin replaces any colours you have specified in your configuration (for instance the `Goal` parameter of an achievement) and displays texts in grey and italic.
+
 ***
 
 ### Other
 
-#### 10. Can the dev add support for MCMMO, MythicMobs or any other exotic plugin?
+#### 11. Can the dev add support for MCMMO, MythicMobs or any other exotic plugin?
 
 This has been requested quite a few times, and it will not be added, unless another developer takes care of it. I do not use these plugin, and it would take me days to read the documentations to know what they're about, set them up, test them extensively to figure out what achievement categories to add, read the API documentations and finally do the coding. All this for something that most of the active supporters/donators of the plugin and myself wouldn't use. This is applicable to any other non standard plugin.
 
-#### 11. Why isn't the dev responding to my PMs?
+#### 12. Why isn't the dev responding to my PMs?
 
 I tend to only respond to PMs for matters strictly relating to the code or donations, especially if there is a lack of basic good manners in your PM (for instance saying "hello" or "thank you"). If you need help or want to make a request, please use the [issue tracker](https://github.com/PyvesB/AdvancedAchievements/issues).
