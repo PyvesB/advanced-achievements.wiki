@@ -1,7 +1,3 @@
-_Please read carefully before requesting help or complaining about any issues. Also ensure that you are using the latest version of the plugin, that you have read the other parts of the documentation, that you have correctly set the permissions and that you have fully restarted your server._
-
-***
-
 ### General questions about the configuration
 
 #### 1. Name, DisplayName, Goal and Message, what's all this about?
