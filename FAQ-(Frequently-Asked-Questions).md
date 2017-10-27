@@ -53,7 +53,7 @@ When an achievement has not yet been received, the plugin replaces any colours y
 
 #### 10. Can the dev add support for MCMMO, MythicMobs or any other exotic plugin?
 
-This has been requested quite a few times and I will personally not be adding such features, but feel free to open a pull request with your own implementation. These are not plugins I use, therefore I don't know anything about them and I am not interested in working with them. This is applicable to any other non standard plugin.
+This has been requested quite a few times and unfortunately I will not be personally adding such features. These are not plugins I use, therefore I don't know anything about them and I am not interested in working with them. Nevertheless, feel free to open a pull request with your own implementation!
 
 #### 11. Why isn't the dev responding to my messages?
 
