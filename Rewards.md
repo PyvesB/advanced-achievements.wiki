@@ -20,7 +20,7 @@ Reward:
   Money: 1
 ````
 ### Item
-Use a [Material](hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name:
+Use a [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name:
 ````
 Reward:
   Item: diamond 1
