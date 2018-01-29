@@ -9,7 +9,7 @@ Setting up the plugin is pretty straightforward and does not require any specifi
 * Make sure your YAML syntax is right by pasting your configuration files [here](http://yaml-online-parser.appspot.com/).
 * To use the `PetMasterGive` and `PetMasterReceive` achievement categories, you must download the [Pet Master](https://github.com/PyvesB/PetMaster) plugin and put it in your _plugins_ folder. You can also choose to disable these two categories by adding them to the `DisabledCategories` list.
 * If you have [BungeeTabListPlus](https://www.spigotmc.org/resources/bungeetablistplus.313/) installed on your server, you can use the `achievement_count` placeholder in your tab list.
-* If you have [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) installed on your server, you can use the placeholders listed [here](https://github.com/PyvesB/AdvancedAchievements/pull/269).
+* If you have [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) installed on your server, you can use the placeholders listed [here](https://github.com/PyvesB/AdvancedAchievements/wiki/Placeholders).
 * Configure permissions if you want to change default behaviour of Advanced Achievements.
 * Restart the server. You're done setting up Advanced Achievements!
 * If running Minecraft 1.12, you can run the _/aach generate_ command to generate a Minecraft advancement for every achievement you have defined!
