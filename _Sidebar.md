@@ -1,4 +1,4 @@
-Wiki content
+Wiki pages
 -------------------
 
 * [Home](https://github.com/PyvesB/AdvancedAchievements/wiki)
