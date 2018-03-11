@@ -20,10 +20,10 @@ Setting up the plugin is pretty straightforward and does not require any specifi
 
 The compiled version of Advanced Achievements you can find on Bukkit or Spigot is not compatible with the old Minecraft 1.7.9/1.7.10 versions. Nevertheless you can build your own compatible version!
 
-* Clone or fork the repository. If you need help setting up your own working copy, please refer to [this guide](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers#setting-your-own-working-copy-of-the-project).
-* Replace the contents of the _pom.xml_ file by [this version](https://gist.github.com/PyvesB/994b1c5944677d6a9be27647bec01e95). Be sure to edit the `<version>` tag so that it matches the latest version of the plugin.
-* Compile your custom version and enjoy Advanced Achievements for Minecraft 1.7.9/1.7.10! 
+* Clone or fork the repository.
+* Compile the project and copy _target/AdvancedAchievement-1.7.9-1.7.10.jar_ to your server. If you need help setting up your own working copy, please refer to [this guide](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers#setting-your-own-working-copy-of-the-project).
 * You may see a few warnings in your server's logs when the plugin is loaded. Read the messages, Advanced Achievements will guide you through which configuration items you should tune!
+* Enjoy Advanced Achievements for Minecraft 1.7.9/1.7.10! 
 
 ***
 
