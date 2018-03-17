@@ -1,6 +1,6 @@
 ### General procedure
 
-If you are running an old Minecraft version (1.7.9/1.7.10), please refer to the next section.
+If you are running an old Minecraft version (1.7.9/1.7.10), please refer to the [next section](https://github.com/PyvesB/AdvancedAchievements/wiki/Installation#compiling-the-plugin-for-minecraft-1791710).
 
 Setting up the plugin is pretty straightforward and does not require any specific knowledge. It is recommended to do this procedure on a test server first, or on your personal computer, and then upload the configuration files on your main servers. This will prevent users from getting achievements while you're still setting the plugin up.
 
@@ -18,7 +18,7 @@ Setting up the plugin is pretty straightforward and does not require any specifi
 
 ### Compiling the plugin for Minecraft 1.7.9/1.7.10
 
-The compiled version of Advanced Achievements you can find on Bukkit or Spigot is not compatible with the old Minecraft 1.7.9/1.7.10 versions. Nevertheless you can build your own compatible version!
+The compiled version of Advanced Achievements you can find on Bukkit or Spigot is not compatible with the old Minecraft 1.7.9/1.7.10 versions. Nevertheless you can build your own compatible version very easily!
 
 * Clone or fork the repository.
 * Compile the project and copy _target/AdvancedAchievement-1.7.9-1.7.10.jar_ to your server. If you need help setting up your own working copy, please refer to [this guide](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers#setting-your-own-working-copy-of-the-project).
