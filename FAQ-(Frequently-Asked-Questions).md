@@ -23,17 +23,24 @@ Item IDs are not supported, as they are deprecated and will likely be deleted fr
 
 As only the names in _config.yml_ have changed, but not the ones in the database, you would have to also update the values in the database. More generally, you should only change `DisplayName`, `Message` and `Goal`, but not `Name`.
 
-#### 5. Why isn't MySQL/PostgreSQL working?
+#### 5. How can I track multiple types for categories with sub-categories (_Places_, _Kills_, _Breaks_, _Crafts_, _Breeding_, _PlayerCommands_)?
+
+Separate the different types using `|`, for instance:
+````
+Kills:
+  zombie|pig_zombie|zombie_horse|zombie_villager:
+    1:
+      Message: The first time you killed any kind of zombie!
+      DisplayName: The Walking Dead
+      Name: kills_1_any_zombie
+````
+Note that when you create a new group of types with `|`, progress will start at 0 regardless of existing player statistics for any of the types considered individually. Also, if ever you add/remove a type from the group, progress for this sub-category group will start back at 0 as well.
+
+#### 6. Why isn't MySQL/PostgreSQL working?
 
 Advanced Achievements with MySQL has been tested and is used flawlessly by hundreds of servers on a daily basis. Please ensure that your database is correctly configured, that you have specified the correct username, password and address (which must include the database name). Also do one full restart of your server (`/aach reload` is not sufficient). If you still can't get it working, please send me your login information privately and I will send you back the correct configurations to insert in *config.yml*.
 
 For information about how to set up PostgreSQL, please visit the [Installation](https://github.com/PyvesB/AdvancedAchievements/wiki/Installation) section of this Wiki.
-
-#### 6. Why is the plugin not working or why am I getting errors in the console?
-
-Please view the error logs of your server for more information. You may have violated the YAML syntax. Rules are very strict for *.yml* files, please check your syntax using [this checker](http://yaml-online-parser.appspot.com).
-
-Also, you should not delete any top level parameters from the configuration file, or you may get spammed by errors in the console (example: `NullPointerException`). If you want to disable a category, add it to the `DisabledCategories` list and set the category to `{}`. If you haven't altered the config, please open an issue.
 
 #### 7. Why is everything messed up in the /aach list GUI?
 
