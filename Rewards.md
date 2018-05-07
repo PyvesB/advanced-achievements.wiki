@@ -55,6 +55,14 @@ Command:
   Execute: "say §7ALERT: §4PLAYER§7 has become the §4STONE GOD§7!"
   Display: Become the Stone God!
 ````
+You can specify a list of messages to display:
+````
+Command:
+  Execute: tp PLAYER 552 565 25
+  Display:
+    - Teleportation to the Paradise Isle!
+    - Discover a whole new unexplored realm!
+````
 You can omit the `Display` parameter, in which case `list-reward-command` in _lang.yml_ will be used:
 ````
 Command:
