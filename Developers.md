@@ -1,3 +1,95 @@
+### Using the API
+
+In your own plugin project, you might want to retrieve data from Advanced Achievements. Here is a table showing which versions of the API are compatible with which versions of the plugin:
+
+| API version | Plugin version |
+|:-:| :-: |
+| 1.0.0 | >= 5.8.0 |
+
+To integrate with the API, follow these steps:
+* Add the following repository and dependency to your _pom.xml_:
+````
+<repository>
+  <id>advanced-achievements-repo</id>
+  <url>https://raw.github.com/PyvesB/AdvancedAchievements/mvn-repo/</url>
+</repository>
+<dependency>
+  <groupId>com.hm.achievement</groupId>
+  <artifactId>advanced-achievements-api</artifactId>
+  <version>1.0.0</version>
+  <scope>provided</scope>
+</dependency>
+````
+You can alternatively simply include the full plugin file to the build path of your project, but that approach is not recommended.
+* Add a piece of code similar to the following in your project:
+````java
+import com.hm.achievement.api.AdvancedAchievementsAPI;
+import com.hm.achievement.api.AdvancedAchievementsAPIFetcher;
+...
+
+Optional<AdvancedAchievementsAPI> advancedAchievementsAPI = APIAdvancedAchievementsAPIFetcher.fetchInstance();
+if (advancedAchievementsAPI.isPresent()) {
+  advancedAchievementsAPI.get(). ...
+}
+````
+To check beforehand that Advanced Achievements is enabled, use `Bukkit.getPluginManager().isPluginEnabled("AdvancedAchievements")`. If you are unsure whether users will have a recent enough version of Advanced Achievements available, you can retrieve the version with `Bukkit.getPluginManager().getPlugin("AdvancedAchievements").getDescription().getVersion()`.
+* Use your `AdvancedAchievementsAPI` object as you wish! The interface with commented method signatures is available [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/advanced-achievements-api/src/main/java/com/hm/achievement/api/AdvancedAchievementsAPI.java).
+* Add Advanced Achievements as a dependency or soft-dependency in your _plugin.yml_:
+````yaml
+# Make Advanced Achievements compulsory:
+depend: [AdvancedAchievements]
+# Or make Advanced Achievements optional:
+softdepend: [AdvancedAchievements]
+````
+
+***
+
+### Listening to achievement events
+
+In your own plugin project, you might want to be notified when a player receives an achievement. That's simple and possible since version 5.0 of the plugin!
+
+* Include the API as a Maven dependency as explained in the previous paragraph.
+* Add a new class similar to the following in your project:
+````java
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.EventPriority;
+import org.bukkit.event.Listener;
+import com.hm.achievement.utils.PlayerAdvancedAchievementEvent;
+...
+
+public class PlayerAdvancedAchievementListener implements Listener {
+
+	...
+
+	@EventHandler(priority = EventPriority.NORMAL, ignoreCancelled = true)
+	public void onPlayerAdvancedAchievementReception(PlayerAdvancedAchievementEvent event) {
+		...
+	}
+}
+````
+* Make sure you add some code to verify that Advanced Achievements is running with an appropriate version and register the listener to your plugin. For instance in your main plugin class:
+````java
+...
+if (Bukkit.getPluginManager().isPluginEnabled("AdvancedAchievements")) {
+    Plugin pluginInstance = Bukkit.getPluginManager().getPlugin("AdvancedAchievements");
+    // Check whether the running version contains the PlayerAdvancedAchievementEvent class.
+    if (Integer.parseInt(Character.toString(pluginInstance.getDescription().getVersion().charAt(0))) >= 5) {
+        getServer().getPluginManager().registerEvents(new PlayerAdvancedAchievementListener(), this);
+    }
+}
+...
+````
+* Add Advanced Achievements as a dependency or soft-dependency in your _plugin.yml_:
+````yaml
+# Make Advanced Achievements compulsory:
+depend: [AdvancedAchievements]
+# Or make Advanced Achievements optional:
+softdepend: [AdvancedAchievements]
+````
+* Congratulations, your listener code will be run each time a player receives an achievement! 
+
+***
+
 ### Setting your own working copy of the project
 
 Ensure you have a working version of the [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Java Development Kit).
@@ -29,83 +121,3 @@ ARROWS("Arrows", "list-arrows", "Arrows Shot", "When an arrow is shot."),
 * Add your achievements for this new category in _config.yml_. You're done!
 
 If you're happy with what you've done, why not contribute and open a pull request?
-
-***
-
-### Using the API
-
-In your own plugin project, you might want to retrieve data from Advanced Achievements. Simply integrate with its API!
-
-* Download the latest version of Advanced Achievements from [Bukkit](https://dev.bukkit.org/projects/advanced-achievements) or [Spigot](https://www.spigotmc.org/resources/authors/darkpyves.51327/).
-* Add the file to the build path of your project.
-* Add a piece of code similar to the following in your project:
-````java
-import com.hm.achievement.api.AdvancedAchievementsAPI;
-import com.hm.achievement.api.AdvancedAchievementsBukkitAPI;
-...
-
-if (Bukkit.getPluginManager().isPluginEnabled("AdvancedAchievements")) {
-    Plugin pluginInstance = Bukkit.getPluginManager().getPlugin("AdvancedAchievements");
-    // Check whether the running version contains the API classes.
-    if (Integer.parseInt(Character.toString(pluginInstance.getDescription().getVersion().charAt(0))) >= 5) {
-        AdvancedAchievementsAPI advancedAchievementsAPI = AdvancedAchievementsBukkitAPI.linkAdvancedAchievements();
-        advancedAchievementsAPI. ...
-    }
-}
-...
-````
-* Use your `AdvancedAchievementsAPI` object as you wish! The interface with commented method signatures is available [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/src/main/java/com/hm/achievement/api/AdvancedAchievementsAPI.java).
-* Add Advanced Achievements as a dependency or soft-dependency in your _plugin.yml_:
-````yaml
-# Make Advanced Achievements compulsory:
-depend: [AdvancedAchievements]
-# Or make Advanced Achievements optional:
-softdepend: [AdvancedAchievements]
-````
-
-***
-
-### Listening to achievement events
-
-In your own plugin project, you might want to be notified when a player receives an achievement. That's simple!
-
-* Download the latest version of Advanced Achievements from [Bukkit](https://dev.bukkit.org/projects/advanced-achievements) or [Spigot](https://www.spigotmc.org/resources/authors/darkpyves.51327/).
-* Add the file to the build path of your project.
-* Add a new class similar to the following in your project:
-````java
-import org.bukkit.event.EventHandler;
-import org.bukkit.event.EventPriority;
-import org.bukkit.event.Listener;
-import com.hm.achievement.utils.PlayerAdvancedAchievementEvent;
-...
-
-public class PlayerAdvancedAchievementListener implements Listener {
-
-	...
-
-	@EventHandler(priority = EventPriority.NORMAL, ignoreCancelled = true)
-	public void onPlayerAdvancedAchievementReception(PlayerAdvancedAchievementEvent event) {
-		...
-	}
-}
-````
-* Make sure you add some code to verify that Advanced Achievements is running with a minimum version of 5.0, and register the listener to your plugin. For instance in your main plugin class:
-````java
-...
-if (Bukkit.getPluginManager().isPluginEnabled("AdvancedAchievements")) {
-    Plugin pluginInstance = Bukkit.getPluginManager().getPlugin("AdvancedAchievements");
-    // Check whether the running version contains the PlayerAdvancedAchievementEvent class.
-    if (Integer.parseInt(Character.toString(pluginInstance.getDescription().getVersion().charAt(0))) >= 5) {
-        getServer().getPluginManager().registerEvents(new PlayerAdvancedAchievementListener(), this);
-    }
-}
-...
-````
-* Add Advanced Achievements as a dependency or soft-dependency in your _plugin.yml_:
-````yaml
-# Make Advanced Achievements compulsory:
-depend: [AdvancedAchievements]
-# Or make Advanced Achievements optional:
-softdepend: [AdvancedAchievements]
-````
-* Congratulations, your listener code will be run each time a player receives an achievement! 
