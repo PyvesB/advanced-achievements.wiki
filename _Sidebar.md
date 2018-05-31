@@ -10,4 +10,4 @@ Wiki pages
 * [FAQ (Frequently Asked Questions)](https://github.com/PyvesB/AdvancedAchievements/wiki/FAQ-(Frequently-Asked-Questions))
 * [Developers](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers)
   * [API](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers#api)
-  * [Modifying the plugin](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers#contributing-or-modifying-the-plugin)
+  * [Modifying the plugin](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers#modifying-the-plugin)
