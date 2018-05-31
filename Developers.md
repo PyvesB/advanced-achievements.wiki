@@ -1,3 +1,5 @@
+## API
+
 ### Using the API
 
 In your own plugin project, you might want to retrieve data from Advanced Achievements. Here is a table showing which versions of the API are compatible with which versions of the plugin:
@@ -89,6 +91,8 @@ softdepend: [AdvancedAchievements]
 * Congratulations, your listener code will be run each time a player receives an achievement! 
 
 ***
+
+## Contributing or modifying the plugin
 
 ### Setting your own working copy of the project
 
