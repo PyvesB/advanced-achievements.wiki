@@ -35,7 +35,7 @@ if (advancedAchievementsAPI.isPresent()) {
 }
 ````
 To check beforehand that Advanced Achievements is enabled, use `Bukkit.getPluginManager().isPluginEnabled("AdvancedAchievements")`. If you are unsure whether users will have a recent enough version of Advanced Achievements available, you can retrieve the version with `Bukkit.getPluginManager().getPlugin("AdvancedAchievements").getDescription().getVersion()`.
-* Use your `AdvancedAchievementsAPI` object as you wish! The interface with commented method signatures is available [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/advanced-achievements-api/src/main/java/com/hm/achievement/api/AdvancedAchievementsAPI.java).
+* Use your `AdvancedAchievementsAPI` object as you wish! The interface with commented method signatures is available [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/advanced-achievements-api/src/main/java/com/hm/achievement/api/AdvancedAchievementsAPI.java). Feel free to open an [issue](https://github.com/PyvesB/AdvancedAchievements/issues) if you need any help!
 * Add Advanced Achievements as a dependency or soft-dependency in your _plugin.yml_:
 ````yaml
 # Make Advanced Achievements compulsory:
@@ -88,11 +88,11 @@ depend: [AdvancedAchievements]
 # Or make Advanced Achievements optional:
 softdepend: [AdvancedAchievements]
 ````
-* Congratulations, your listener code will be run each time a player receives an achievement! 
+* Congratulations, your listener code will be run each time a player receives an achievement!
 
 ***
 
-## Contributing or modifying the plugin
+## Modifying the plugin
 
 ### Setting your own working copy of the project
 
