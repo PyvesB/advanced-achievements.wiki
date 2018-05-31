@@ -25,7 +25,7 @@ As only the names in _config.yml_ have changed, but not the ones in the database
 
 #### 5. How can I track multiple types for categories with sub-categories (_Places_, _Kills_, _Breaks_, _Crafts_, _Breeding_, _PlayerCommands_)?
 
-Separate the different types using `|`, for instance:
+Separate the different types using `|`. For instance:
 ````
 Kills:
   zombie|pig_zombie|zombie_horse|zombie_villager:
@@ -38,7 +38,7 @@ Note that when you create a new group of types with `|`, progress will start at 
 
 #### 6. Why isn't MySQL/PostgreSQL working?
 
-Advanced Achievements with MySQL has been tested and is used flawlessly by hundreds of servers on a daily basis. Please ensure that your database is correctly configured, that you have specified the correct username, password and address (which must include the database name). Also do one full restart of your server (`/aach reload` is not sufficient). If you still can't get it working, please send me your login information privately and I will send you back the correct configurations to insert in *config.yml*.
+Advanced Achievements with MySQL has been thoroughly tested and is used flawlessly by hundreds of servers on a daily basis. Please ensure that your database is correctly configured, that you have specified the correct username, password and address (which must include the database name). Also do one full restart of your server (`/aach reload` is not sufficient). If you still can't get it working, please send me your login information privately and I will send you back the correct configurations to insert in *config.yml*.
 
 For information about how to set up PostgreSQL, please visit the [Installation](https://github.com/PyvesB/AdvancedAchievements/wiki/Installation) section of this Wiki.
 
@@ -48,7 +48,7 @@ If you don't want the obfuscation effect, set `ObfuscateNotReceived` to false in
 
 #### 8. Why are achievement descriptions greyed out in the /aach list GUI?
 
-When an achievement has not yet been received, the plugin replaces any colours you have specified in your configuration (for instance the `Goal` parameter of an achievement) and displays texts in grey and italic.
+When an achievement has not yet been received, the plugin automatically replaces any colours you have specified in your configuration (for instance the `Goal` parameter of an achievement) and displays texts in grey and italic.
 
 ***
 
@@ -56,7 +56,7 @@ When an achievement has not yet been received, the plugin replaces any colours y
 
 #### 9. Can the dev add support for MCMMO, MythicMobs or any other exotic plugin?
 
-This has been requested quite a few times and unfortunately I will not be personally adding such features. These are not plugins I use, therefore I don't know anything about them and I am not interested in working with them. Nevertheless, feel free to open a pull request with your own implementation!
+This has been requested quite a few times and unfortunately I will not be adding such features myself. These are not plugins I use, therefore I don't know anything about them and I wouldn't find it interesting to work with them. Nevertheless, feel free to open a pull request with your own implementation!
 
 #### 10. Why isn't the dev responding to my messages?
 
