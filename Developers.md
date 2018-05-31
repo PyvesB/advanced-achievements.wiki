@@ -50,7 +50,7 @@ softdepend: [AdvancedAchievements]
 
 In your own plugin project, you might want to be notified when a player receives an achievement. That's simple and possible since version 5.0 of the plugin!
 
-* Include the API as a Maven dependency as explained in the previous paragraph.
+* Include the API as a Maven dependency as explained in the [previous paragraph](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers#using-the-api).
 * Add a new class similar to the following in your project:
 ````java
 import org.bukkit.event.EventHandler;
