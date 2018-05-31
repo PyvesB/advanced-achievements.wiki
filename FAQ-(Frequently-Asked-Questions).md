@@ -44,13 +44,9 @@ For information about how to set up PostgreSQL, please visit the [Installation](
 
 #### 7. Why is everything messed up in the /aach list GUI?
 
-If you don't want the obfuscation effect, set `ObfuscateNotReceived` to false in the configuration. Also, use `F3 + H` when playing to hide the objects extra information.
+If you don't want the obfuscation effect, set `ObfuscateNotReceived` to false in the configuration. Also, use `F3 + H` when playing to hide the extra information that appears when hovering over an object.
 
-#### 8. Why can players get items out of the /aach list GUI?
-
-You most likely have a string encoding problem; UTF-8 is used by default in Advanced Achievements. Check the `list-gui-title` parameter in your *lang.yml* file.
-
-#### 9. Why are achievement descriptions greyed out in the /aach list GUI?
+#### 8. Why are achievement descriptions greyed out in the /aach list GUI?
 
 When an achievement has not yet been received, the plugin replaces any colours you have specified in your configuration (for instance the `Goal` parameter of an achievement) and displays texts in grey and italic.
 
@@ -58,10 +54,10 @@ When an achievement has not yet been received, the plugin replaces any colours y
 
 ### Other
 
-#### 10. Can the dev add support for MCMMO, MythicMobs or any other exotic plugin?
+#### 9. Can the dev add support for MCMMO, MythicMobs or any other exotic plugin?
 
 This has been requested quite a few times and unfortunately I will not be personally adding such features. These are not plugins I use, therefore I don't know anything about them and I am not interested in working with them. Nevertheless, feel free to open a pull request with your own implementation!
 
-#### 11. Why isn't the dev responding to my messages?
+#### 10. Why isn't the dev responding to my messages?
 
 I am active on various websites, but tend to only reply to messages posted on GitHub, especially if you are lacking basic good manners (for instance saying "hello" or "thank you"). If you need help or want to make a request, please use the [issue tracker](https://github.com/PyvesB/AdvancedAchievements/issues), which serves as a centralised and organised place to provide efficient support.
