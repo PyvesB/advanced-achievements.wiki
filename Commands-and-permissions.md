@@ -24,4 +24,4 @@
 
 ### Permissions
 
-A complete list of permissions with their description can be found [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/src/main/resources/plugin.yml).
+A complete list of permissions with their description can be found [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/advanced-achievements-plugin/src/main/resources/plugin.yml).
