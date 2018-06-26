@@ -24,7 +24,7 @@
 
 ### Aliases
 
-The following aliases can be used instead of the standard **/aach**: **/aa**, **/aachievements** or **/advancedachievements**.
+The following aliases can also be used instead of the standard **/aach**: **/aa**, **/aachievements** and **/advancedachievements**.
 
 ***
 
