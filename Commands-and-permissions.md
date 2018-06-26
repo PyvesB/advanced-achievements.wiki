@@ -22,6 +22,12 @@
 
 ***
 
+### Aliases
+
+The following aliases can be used instead of the standard **/aach**: **/aa**, **/aachievements** or **/advancedachievements**.
+
+***
+
 ### Permissions
 
 A complete list of permissions with their description can be found [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/advanced-achievements-plugin/src/main/resources/plugin.yml).
