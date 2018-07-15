@@ -98,21 +98,22 @@ softdepend: [AdvancedAchievements]
 
 Ensure you have a working version of the [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Java Development Kit).
 
+Fork the repository by clicking on the *Fork* icon on the top right of the page.  
+You can also simply clone or download it by going to the [main page](https://github.com/PyvesB/AdvancedAchievements).
+
 #### Eclipse
 
-* Fork the repository by clicking on the *Fork* icon on the top right of the page. You can also simply clone or download it by going to the [main page](https://github.com/PyvesB/AdvancedAchievements).
 * In Eclipse, go to *File* -> *Import...* -> *Maven* -> *Existing Maven Projects*.
 * In the *Root Directory* field, select the location where you downloaded the Advanced Achievements repository.
 * Tick the `pom.xml` box that appears in the *Projects* field and click *Finish*.
 * To compile the plugin, in the *Package Explorer* window, right click on the imported project, then *Run As* -> *Maven Install*.
 * The plugin will be generated in the *target* folder of the project.
 
-#### IntelliJ
+#### IntelliJ IDEA
 
-- Fork the repository by clicking on the Fork icon on the top right of the page. You can also simply clone or download it by going to the [main page](https://github.com/PyvesB/AdvancedAchievements).
-- In IntelliJ go to *Open..* and open the repository root folder
-  - IntelliJ will run Sync on the maven project - if not click the *Configure maven project* pop-up that appears
-- If not yet installed, install *Maven Helper*-plugin to run maven goals inside IntelliJ (For next steps)
+- In IntelliJ IDEA go to *Open..* and open the repository root folder (Your download location)
+  - IDEA will run Sync on the maven project - if not click the *Configure maven project* pop-up that appears
+- If not yet installed, install *Maven Helper*-plugin to run maven goals inside IDEA (For next steps)
 - To compile the plugin, in *Project* right click *AdvancedAchievements* > :gear: *Run Maven* > *install*, this will run `mvn install:install`
 - The plugin will be generated in the *target* folder of the project.
 
