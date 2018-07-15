@@ -1,4 +1,4 @@
-## API
+# API
 
 ### Using the API
 
@@ -92,13 +92,13 @@ softdepend: [AdvancedAchievements]
 
 ***
 
-## Modifying the plugin
+# Modifying the plugin
 
 ### Setting your own working copy of the project
 
 Ensure you have a working version of the [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Java Development Kit).
 
-The following steps are for the [Eclipse](https://eclipse.org/) development environment, but will be similar on other IDEs.
+#### Eclipse
 
 * Fork the repository by clicking on the *Fork* icon on the top right of the page. You can also simply clone or download it by going to the [main page](https://github.com/PyvesB/AdvancedAchievements).
 * In Eclipse, go to *File* -> *Import...* -> *Maven* -> *Existing Maven Projects*.
@@ -106,6 +106,19 @@ The following steps are for the [Eclipse](https://eclipse.org/) development envi
 * Tick the `pom.xml` box that appears in the *Projects* field and click *Finish*.
 * To compile the plugin, in the *Package Explorer* window, right click on the imported project, then *Run As* -> *Maven Install*.
 * The plugin will be generated in the *target* folder of the project.
+
+#### IntelliJ
+
+- Fork the repository by clicking on the Fork icon on the top right of the page. You can also simply clone or download it by going to the [main page](https://github.com/PyvesB/AdvancedAchievements).
+- In IntelliJ go to *Open..* and open the repository root folder
+  - IntelliJ will run Sync on the maven project - if not click the *Configure maven project* pop-up that appears
+- If not yet installed, install *Maven Helper*-plugin to run maven goals inside IntelliJ (For next steps)
+- To compile the plugin, in *Project* right click *AdvancedAchievements* > :gear: *Run Maven* > *install*, this will run `mvn install:install`
+- The plugin will be generated in the *target* folder of the project.
+
+For easy PRs:
+- Use tabs: *Settings* > *Editor* > *Code Style* > *Java* > *Tabs and indents* > *Use tab character*
+- You can run `mvn formatter:format` with :gear: *Run Maven* > *Plugins* > *maven-formatter-plugin* > *formatter:format*
 
 ***
 
