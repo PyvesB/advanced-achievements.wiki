@@ -7,6 +7,7 @@ Wiki pages
 * [Rewards](https://github.com/PyvesB/AdvancedAchievements/wiki/Rewards)
 * [Placeholders](https://github.com/PyvesB/AdvancedAchievements/wiki/Placeholders)
 * [Updating the plugin](https://github.com/PyvesB/AdvancedAchievements/wiki/Updating-the-plugin)
+* [Migrating to Minecraft 1.13](https://github.com/PyvesB/AdvancedAchievements/wiki/Migrating-to-Minecraft-1.13)
 * [FAQ (Frequently Asked Questions)](https://github.com/PyvesB/AdvancedAchievements/wiki/FAQ-(Frequently-Asked-Questions))
 * [Developers](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers)
   * [API](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers#api)
