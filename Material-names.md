@@ -1,12 +1,12 @@
 Here are the material names you can use for the _Breaks_, _Places_, _Crafts_ achievement categories, item rewards and objects inside _gui.yml_.
 
-* [1.13]()
-* [1.12]()
-* [1.11]()
-* [1.10]()
-* [1.9]()
-* [1.8]()
-* [1.7]()
+* [1.13](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names#minecraft-113)
+* [1.12](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names#minecraft-112)
+* [1.11](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names#minecraft-111)
+* [1.10](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names#minecraft-110)
+* [1.9](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names#minecraft-19)
+* [1.8](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names#minecraft-18)
+* [1.7](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names#minecraft-17)
 
 ### Minecraft 1.13
 
