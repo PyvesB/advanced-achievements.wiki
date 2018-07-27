@@ -1,4 +1,4 @@
-Here are the entity names you can use for the _Kills_ and _Breeding_ achievement categories.
+Here are the entity names you can use for the _Kills_ and _Breeding_ achievement categories, listed by Minecraft version:
 
 * [1.13](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-113)
 * [1.12](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-112)
@@ -291,3 +291,34 @@ Here are the entity names you can use for the _Kills_ and _Breeding_ achievement
 * player
 
 ### Minecraft 1.7
+
+* creeper
+* skeleton
+* spider
+* giant
+* zombie
+* slime
+* ghast
+* pig_zombie
+* enderman
+* cave_spider
+* silverfish
+* blaze
+* magma_cube
+* ender_dragon
+* wither
+* bat
+* witch
+* pig
+* sheep
+* cow
+* chicken
+* squid
+* wolf
+* mushroom_cow
+* snowman
+* ocelot
+* iron_golem
+* horse
+* villager
+* player
