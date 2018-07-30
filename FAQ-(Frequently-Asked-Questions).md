@@ -17,7 +17,7 @@ Simply set its name to "" in _lang.yml_. This will not disable the achievement a
 
 #### 3. Why do the items I specify for the achievements or rewards not work?
 
-Item IDs are not supported, as they are deprecated and will likely be deleted from a future Minecraft version. Make sure you are using the Material names from [this page](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names). Please specify the names fully in lower-case. Metadata information is supported for the `Places`, `Crafts` and `Breaks` achievements; for instance `sand:1` is red sand.
+Make sure you are using material names from [this page](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names). Please specify the names fully in lower-case. For Minecraft versions prior to 1.13, metadata information is supported for the `Places`, `Crafts` and `Breaks` achievements; for instance `sand:1` is red sand.
 
 #### 4. I have changed the Name parameter of an achievement, why do players who had previously received it no longer have it?
 
