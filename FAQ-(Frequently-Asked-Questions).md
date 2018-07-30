@@ -17,7 +17,7 @@ Simply set its name to "" in _lang.yml_. This will not disable the achievement a
 
 #### 3. Why do the items I specify for the achievements or rewards not work?
 
-Item IDs are not supported, as they are deprecated and will likely be deleted from a future Minecraft version. Make sure you are using the Material names from [this page](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). Please specify the names fully in lower-case. Metadata information is supported for the `Places`, `Crafts` and `Breaks` achievements; for instance `sand:1` is red sand.
+Item IDs are not supported, as they are deprecated and will likely be deleted from a future Minecraft version. Make sure you are using the Material names from [this page](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names). Please specify the names fully in lower-case. Metadata information is supported for the `Places`, `Crafts` and `Breaks` achievements; for instance `sand:1` is red sand.
 
 #### 4. I have changed the Name parameter of an achievement, why do players who had previously received it no longer have it?
 
@@ -54,7 +54,7 @@ When an achievement has not yet been received, the plugin automatically replaces
 
 ### Other
 
-#### 9. Can the dev add support for MCMMO, MythicMobs or any other exotic plugin?
+#### 9. Can the dev add support for MCMMO or any other exotic plugin?
 
 This has been requested quite a few times and unfortunately I will not be adding such features myself. These are not plugins I use, therefore I don't know anything about them and I wouldn't find it interesting to work with them. Nevertheless, feel free to open a pull request with your own implementation!
 
