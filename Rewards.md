@@ -73,3 +73,4 @@ You can chain several commands by separating them with a `;`:
 Command:
   Execute: give PLAYER 158 10; give PLAYER 126 5
 ````
+As you may have guessed, `PLAYER` is a variable for the player's name. You can also use `PLAYER_WORLD`, `PLAYER_X`, `PLAYER_Y`, `PLAYER_Z`, which will translate to the name of the world the player is currently in, or his X, Y or Z coordinate.
