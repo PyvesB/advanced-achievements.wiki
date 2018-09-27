@@ -1,8 +1,8 @@
-
+Here are the sound names you can use for the _SoundBook_, _SoundStats_ and _SoundRanking_ parameters in _config.yml_:
 
 * [1.13+](https://github.com/PyvesB/AdvancedAchievements/wiki/Sound-names#minecraft-113)
-* [1.9 - 1.12](https://github.com/PyvesB/AdvancedAchievements/wiki/_new#minecraft-19---112)
-* [1.9 - 1.12](https://github.com/PyvesB/AdvancedAchievements/wiki/_new#minecraft-17---18)
+* [1.9 - 1.12](https://github.com/PyvesB/AdvancedAchievements/wiki/Sound-names#minecraft-19---112)
+* [1.9 - 1.12](https://github.com/PyvesB/AdvancedAchievements/wiki/Sound-names#minecraft-17---18)
 
 ### Minecraft 1.13+
 
