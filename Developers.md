@@ -6,7 +6,8 @@ In your own plugin project, you might want to retrieve data from Advanced Achiev
 
 | API version | Plugin version |
 |:-:| :-: |
-| 1.0.0 | >= 5.8.0 |
+| 1.0.0 | 5.8.0 - 5.9.3 |
+| 1.1.0 | >= 5.10.0 |
 
 To integrate with the API, follow these steps:
 * Add the following repository and dependency to your _pom.xml_:
@@ -18,7 +19,7 @@ To integrate with the API, follow these steps:
 <dependency>
   <groupId>com.hm.achievement</groupId>
   <artifactId>advanced-achievements-api</artifactId>
-  <version>1.0.0</version>
+  <version>1.1.0</version>
   <scope>provided</scope>
 </dependency>
 ````
