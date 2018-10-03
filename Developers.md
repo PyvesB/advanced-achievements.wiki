@@ -6,8 +6,8 @@ In your own plugin project, you might want to retrieve data from Advanced Achiev
 
 | API version | Plugin version |
 |:-:| :-: |
-| 1.0.0 | 5.8.0 - 5.9.3 |
 | 1.1.0 | >= 5.10.0 |
+| 1.0.0 | 5.8.0 - 5.9.3 |
 
 To integrate with the API, follow these steps:
 * Add the following repository and dependency to your _pom.xml_:
