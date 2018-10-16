@@ -35,4 +35,4 @@ The following aliases can also be used instead of the standard **/aach**: **/aa*
 
 ### Permissions
 
-A complete list of permissions with their description can be found [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/advanced-achievements-plugin/src/main/resources/plugin.yml).
+A complete list of permissions with their description can be found [here](https://github.com/PyvesB/AdvancedAchievements/blob/74a985929ceab1413c43e8117bcad22284919928/advanced-achievements-plugin/src/main/resources/plugin.yml#L15).
