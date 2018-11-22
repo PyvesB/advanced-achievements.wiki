@@ -38,9 +38,7 @@ Note that when you create a new group of types with `|`, progress will start at 
 
 #### 6. Why isn't MySQL/PostgreSQL working?
 
-Advanced Achievements with MySQL has been thoroughly tested and is used flawlessly by hundreds of servers on a daily basis. Please ensure that your database is correctly configured, that you have specified the correct username, password and address (which must include the database name). Also do one full restart of your server (`/aach reload` is not sufficient). If you still can't get it working, please send me your login information privately and I will send you back the correct configurations to insert in *config.yml*.
-
-For information about how to set up PostgreSQL, please visit the [Installation](https://github.com/PyvesB/AdvancedAchievements/wiki/Installation) section of this Wiki.
+Advanced Achievements with MySQL/PostgreSQL has been thoroughly tested and is used flawlessly by hundreds of servers on a daily basis. Please ensure that your database is correctly configured, that you have specified the correct username, password and address (which must include the database name). Also do one full restart of your server (`/aach reload` is not sufficient). If you still can't get it working, please send me your login information privately and I will send you back the correct configurations to insert in *config.yml*.
 
 #### 7. Why is everything messed up in the /aach list GUI?
 
