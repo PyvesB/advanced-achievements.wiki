@@ -11,19 +11,7 @@
 
 Simply set its name to "" in _lang.yml_. This will not disable the achievement at a global level.
 
-***
-
-### Issues
-
-#### 3. Why do the items I specify for the achievements or rewards not work?
-
-Make sure you are using material names from [this page](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names). Please specify the names fully in lower-case. For Minecraft versions prior to 1.13, metadata information is supported for the `Places`, `Crafts` and `Breaks` achievements; for instance `sand:1` is red sand.
-
-#### 4. I have changed the Name parameter of an achievement, why do players who had previously received it no longer have it?
-
-As only the names in _config.yml_ have changed, but not the ones in the database, you would have to also update the values in the database. More generally, you should only change `DisplayName`, `Message` and `Goal`, but not `Name`.
-
-#### 5. How can I track multiple types for categories with sub-categories (_Places_, _Kills_, _Breaks_, _Crafts_, _Breeding_, _PlayerCommands_)?
+#### 3. How can I track multiple types for categories with sub-categories (_Places_, _Kills_, _Breaks_, _Crafts_, _Breeding_, _PlayerCommands_)?
 
 Separate the different types using `|`. For instance:
 ````
@@ -35,6 +23,18 @@ Kills:
       Name: kills_1_any_zombie
 ````
 Note that when you create a new group of types with `|`, progress will start at 0 regardless of existing player statistics for any of the types considered individually. Also, if ever you add/remove a type from the group, progress for this sub-category group will start back at 0 as well.
+
+***
+
+### Issues
+
+#### 4. Why do the items I specify for the achievements or rewards not work?
+
+Make sure you are using material names from [this page](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names). Please specify the names fully in lower-case. For Minecraft versions prior to 1.13, metadata information is supported for the `Places`, `Crafts` and `Breaks` achievements; for instance `sand:1` is red sand.
+
+#### 5. I have changed the Name parameter of an achievement, why do players who had previously received it no longer have it?
+
+As only the names in _config.yml_ have changed, but not the ones in the database, you would have to also update the values in the database. More generally, you should only change `DisplayName`, `Message` and `Goal`, but not `Name`.
 
 #### 6. Why isn't MySQL/PostgreSQL working?
 
