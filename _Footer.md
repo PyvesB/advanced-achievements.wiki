@@ -1,3 +1,1 @@
 Advanced Achievements - Wiki
-
-:)
