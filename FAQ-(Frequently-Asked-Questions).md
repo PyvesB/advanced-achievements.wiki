@@ -46,7 +46,7 @@ If you don't want the obfuscation effect, set `ObfuscateNotReceived` to false in
 
 #### 8. Why are achievement descriptions greyed out in the /aach list GUI?
 
-When an achievement has not yet been received, the plugin automatically replaces any colours you have specified in your configuration (for instance the `Goal` parameter of an achievement) and displays texts in grey and italic.
+When an achievement has not yet been received, the plugin automatically replaces any colours you have specified in your configuration (for instance the `Goal` parameter of an achievement) and displays texts in grey and italic. You can change the color with the `ListColorNotReceived` configuration parameter.
 
 ***
 
