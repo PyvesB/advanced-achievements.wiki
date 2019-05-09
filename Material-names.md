@@ -1,4 +1,4 @@
-Here are the material names you can use for the _Breaks_, _Places_, _Crafts_ achievement categories, item rewards and objects inside _gui.yml_, listed by Minecraft version:
+Here are the material names you can use for the _Breaks_, _Places_, _Crafts_, _TargetsShot_ achievement categories, item rewards and objects inside _gui.yml_, listed by Minecraft version:
 
 
 * [1.14](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names#minecraft-114)
