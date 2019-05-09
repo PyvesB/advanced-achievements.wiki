@@ -55,6 +55,7 @@ AdvancedAchievements is compatible with the plugin [PlaceholderAPI](https://www.
 - %aach_places_[blockname]% - example: %aach_places_dirt%
 - %aach_breaks_[blockname]% - example: %aach_breaks_stone%
 - %aach_kills_[entityname]% - example: %aach_kills_zombie%
+- %aach_targetsshot_[targetname]% - example: %aach_targetsshot_zombie%
 - %aach_crafts_[itemname]% - example: %aach_crafts_bread%
 - %aach_playercommands_[command]% - example: %aach_playercommands_aach list%
 - %aach_custom_[customname]% - example: %aach_custom_votes%
