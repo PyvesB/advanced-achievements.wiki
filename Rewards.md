@@ -24,15 +24,6 @@ If you have Vault and an economy plugin, you can specify:
 ````
 Money: 1
 ````
-### Item
-Use a [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name:
-````
-Item: diamond 1
-````
-If you want a custom name for your item, add it at the end:
-````
-Item: stone 5 Tombstone
-````
 ### Experience
 Simply:
 ````
@@ -74,3 +65,15 @@ Command:
   Execute: give PLAYER 158 10; give PLAYER 126 5
 ````
 As you may have guessed, `PLAYER` is a variable for the player's name. You can also use `PLAYER_WORLD`, `PLAYER_X`, `PLAYER_Y`, `PLAYER_Z`, which will translate to the name of the world the player is currently in, or his X, Y or Z coordinate.
+
+### Item
+Use a [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) name:
+````
+Item: diamond 1
+````
+If you want a custom name for your item, add it at the end:
+````
+Item: stone 5 Tombstone
+````
+
+The `PLAYER`, `PLAYER_WORLD`, `PLAYER_X`, `PLAYER_Y`, `PLAYER_Z` are also supported here.
