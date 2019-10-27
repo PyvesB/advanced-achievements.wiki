@@ -127,7 +127,7 @@ For easy PRs:
 
 ### Implementing new categories
 
-Adding simple categories directly in Advanced Achievements is rather straightforward and does not require advanced Java knowledge: it's mostly a matter of following the code that's already written!
+Adding simple categories directly in Advanced Achievements is really easy and does not require advanced Java knowledge: it's mostly a matter of following the code that's already written!
 
 * Define a new category by adding a value to the `NormalAchievements.java` enum in the `com.hm.achievement.category` package. For instance:
 ````java
@@ -135,9 +135,8 @@ Adding simple categories directly in Advanced Achievements is rather straightfor
 ARROWS("Arrows", "list-arrows", "Arrows Shot", "When an arrow is shot."),
 ````
 * Add a new listener class to the `com.hm.achievement.listener.statistics` package. `DropsListener.java` is a very simple example you can use as a reference.
-* Add a new binding method in `ReloadableModule.java`.
+* Add a new binding method in `ReloadableModule.java`, similar to the existing ones.
 * Add a new default permission value in _plugin.yml_ (`achievement.count.` followed by the category name in lower case). This file is situated in the _resources_ folder.
-* Add a new default GUI item in _gui.yml_. This file is situated in the _resources_ folder.
-* Add your achievements for this new category in _config.yml_. You're done!
+* Still in the _resources_ folder, update _config.yml_, _lang.yml_ and _gui.yml to include your new category. You're done!
 
 If you're happy with what you've done, why not contribute and open a pull request?
