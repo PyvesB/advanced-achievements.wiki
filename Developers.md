@@ -134,8 +134,8 @@ Adding simple categories directly in Advanced Achievements is rather straightfor
 // CATEGORYCODENAME("CategoryNameInConfigs", "category-language-parameter-for-gui", "Default Name in GUI", "Comments in config.yml."),
 ARROWS("Arrows", "list-arrows", "Arrows Shot", "When an arrow is shot."),
 ````
-* Add a new listener class to the `com.hm.achievement.listener` package. `AchieveDropListener.java` is a very simple example you can use as a reference.
-* Add a new field corresponding to your listener class in `PluginLoader.java`. Register your listener in the `registerListeners()` method. Simply follow the existing code.
+* Add a new listener class to the `com.hm.achievement.listener.statistics` package. `DropsListener.java` is a very simple example you can use as a reference.
+* Add a new binding method in `ReloadableModule.java`.
 * Add a new default permission value in _plugin.yml_ (`achievement.count.` followed by the category name in lower case). This file is situated in the _resources_ folder.
 * Add a new default GUI item in _gui.yml_. This file is situated in the _resources_ folder.
 * Add your achievements for this new category in _config.yml_. You're done!
