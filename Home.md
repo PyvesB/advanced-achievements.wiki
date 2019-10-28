@@ -1,5 +1,5 @@
 <p align="center">
-<img src ="http://images.jupload.fr/1527801683.png" />
+<img src ="https://github.com/PyvesB/AdvancedAchievements/blob/master/images/banner.png?raw=true" />
 <br/>
 </p>
 <p align="center">
