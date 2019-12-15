@@ -30,7 +30,7 @@ Note that when you create a new group of types with `|`, progress will start at 
 
 #### 4. Why do the items I specify for the achievements or rewards not work?
 
-Make sure you are using material names from [this page](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names). Please specify the names fully in lower-case. For Minecraft versions prior to 1.13, metadata information is supported for the `Places`, `Crafts` and `Breaks` achievements; for instance `sand:1` is red sand.
+Make sure you are using material names from [this page](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names). Please specify the names fully in lower-case. Metadata information is supported for the `Places`, `Crafts` and `Breaks` achievements; for instance `sand:1` is red sand for Minecraft versions prior to 1.13.
 
 #### 5. I have changed the Name parameter of an achievement, why do players who had previously received it no longer have it?
 
