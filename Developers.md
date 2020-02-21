@@ -6,7 +6,8 @@ In your own plugin project, you might want to retrieve data from Advanced Achiev
 
 | API version | Plugin version |
 |:-:| :-: |
-| 1.3.0 | >= 5.13.0 |
+| 1.4.0 | >= 5.15.0 |
+| 1.3.0 | 5.13.0 - 5.14.1 |
 | 1.2.0 | 5.12.0 - 5.12.5 |
 | 1.1.0 | 5.10.0 - 5.11.2 |
 | 1.0.0 | 5.8.0 - 5.9.3 |
