@@ -24,7 +24,7 @@ AdvancedAchievements is compatible with the plugin [PlaceholderAPI](https://www.
 - %aach_waterbuckets%
 - %aach_trades%
 - %aach_anvilsused%
-- %aach_enchantements%
+- %aach_enchantments%
 - %aach_beds%
 - %aach_maxlevel%
 - %aach_consumedpotions%
