@@ -12,6 +12,14 @@ When new achievement categories are added to the plugin (for instance `PlayerCom
 
 ***
 
+### Upgrading from a version older than 5.0
+
+Do the upgrade in two steps:
+* please start the server once with version 5.16.0: this will make sure all configuration and database changes from older versions are performed.
+* you can then happily update to version 6.0.0+!
+
+***
+
 ### Upgrading from a version older than 2.5.2
 
 You should generate a whole new _config.yml_ and _lang.yml_ with the latest plugin version, in order to get all the fields that were added in the newer versions.
