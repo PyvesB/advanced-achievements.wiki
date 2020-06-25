@@ -1632,7 +1632,7 @@ Here are the sound names you can use for the _SoundBook_, _SoundStats_ and _Soun
 * weather_rain
 * weather_rain_above
 
-### Minecraft 1.13-1.14
+### Minecraft 1.13 - 1.14
 
 * ambient_cave
 * ambient_underwater_enter
