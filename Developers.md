@@ -33,7 +33,7 @@ import com.hm.achievement.api.AdvancedAchievementsAPI;
 import com.hm.achievement.api.AdvancedAchievementsAPIFetcher;
 ...
 
-Optional<AdvancedAchievementsAPI> advancedAchievementsAPI = APIAdvancedAchievementsAPIFetcher.fetchInstance();
+Optional<AdvancedAchievementsAPI> advancedAchievementsAPI = AdvancedAchievementsAPIFetcher.fetchInstance();
 if (advancedAchievementsAPI.isPresent()) {
   advancedAchievementsAPI.get(). ...
 }
