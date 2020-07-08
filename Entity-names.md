@@ -65,7 +65,7 @@ Here are the entity names you can use for the _Kills_, _TargetsShot_ and _Breedi
 * zombie
 * slime
 * ghast
-* pig_zombie
+* zombified_piglin
 * enderman
 * cave_spider
 * silverfish
@@ -113,6 +113,10 @@ Here are the entity names you can use for the _Kills_, _TargetsShot_ and _Breedi
 * wandering_trader
 * fox
 * bee
+* hoglin
+* piglin
+* strider
+* zoglin
 * fishing_hook
 * lightning
 * player
