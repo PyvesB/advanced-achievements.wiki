@@ -75,5 +75,9 @@ If you want a custom name for your item, add it at the end:
 ````
 Item: stone 5 Tombstone
 ````
+You can chain several items by separating them with a `;`:
+````
+Item: diamond 8; cake 1
+````
 
 The `PLAYER`, `PLAYER_WORLD`, `PLAYER_X`, `PLAYER_Y`, `PLAYER_Z` are also supported here.
