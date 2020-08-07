@@ -1,15 +1,15 @@
 Here are the entity names you can use for the _Kills_, _TargetsShot_ and _Breeding_ achievement categories, listed by Minecraft version. Note that these are all the values available in Minecraft's internals, however, some may not make sense in the context of achievements.
 
-* [1.16](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-116)
-* [1.15](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-115)
-* [1.14](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-114)
-* [1.13](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-113)
-* [1.12](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-112)
-* [1.11](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-111)
-* [1.10](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-110)
-* [1.9](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-19)
-* [1.8](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-18)
-* [1.7](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names#minecraft-17)
+* [1.16](https://github.com/PyvesB/advanced-achievements/wiki/Entity-names#minecraft-116)
+* [1.15](https://github.com/PyvesB/advanced-achievements/wiki/Entity-names#minecraft-115)
+* [1.14](https://github.com/PyvesB/advanced-achievements/wiki/Entity-names#minecraft-114)
+* [1.13](https://github.com/PyvesB/advanced-achievements/wiki/Entity-names#minecraft-113)
+* [1.12](https://github.com/PyvesB/advanced-achievements/wiki/Entity-names#minecraft-112)
+* [1.11](https://github.com/PyvesB/advanced-achievements/wiki/Entity-names#minecraft-111)
+* [1.10](https://github.com/PyvesB/advanced-achievements/wiki/Entity-names#minecraft-110)
+* [1.9](https://github.com/PyvesB/advanced-achievements/wiki/Entity-names#minecraft-19)
+* [1.8](https://github.com/PyvesB/advanced-achievements/wiki/Entity-names#minecraft-18)
+* [1.7](https://github.com/PyvesB/advanced-achievements/wiki/Entity-names#minecraft-17)
 
 ### Minecraft 1.16
 
