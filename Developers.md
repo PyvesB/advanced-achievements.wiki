@@ -18,7 +18,7 @@ To integrate with the API, follow these steps:
 ````
 <repository>
   <id>advanced-achievements-repo</id>
-  <url>https://raw.github.com/PyvesB/AdvancedAchievements/mvn-repo/</url>
+  <url>https://raw.github.com/PyvesB/advanced-achievements/mvn-repo/</url>
 </repository>
 <dependency>
   <groupId>com.hm.achievement</groupId>
@@ -40,7 +40,7 @@ if (advancedAchievementsAPI.isPresent()) {
 }
 ````
 To check beforehand that Advanced Achievements is enabled, use `Bukkit.getPluginManager().isPluginEnabled("AdvancedAchievements")`. If you are unsure whether users will have a recent enough version of Advanced Achievements available, you can retrieve the version with `Bukkit.getPluginManager().getPlugin("AdvancedAchievements").getDescription().getVersion()`.
-* Use your `AdvancedAchievementsAPI` object as you wish! The interface with commented method signatures is available [here](https://github.com/PyvesB/AdvancedAchievements/blob/master/advanced-achievements-api/src/main/java/com/hm/achievement/api/AdvancedAchievementsAPI.java). Feel free to open an [issue](https://github.com/PyvesB/AdvancedAchievements/issues) if you need any help!
+* Use your `AdvancedAchievementsAPI` object as you wish! The interface with commented method signatures is available [here](https://github.com/PyvesB/advanced-achievements/blob/master/advanced-achievements-api/src/main/java/com/hm/achievement/api/AdvancedAchievementsAPI.java). Feel free to open an [issue](https://github.com/PyvesB/advanced-achievements/issues) if you need any help!
 * Add Advanced Achievements as a dependency or soft-dependency in your _plugin.yml_:
 ````yaml
 # Make Advanced Achievements compulsory:
@@ -55,7 +55,7 @@ softdepend: [AdvancedAchievements]
 
 In your own plugin project, you might want to be notified when a player receives an achievement. That's simple and possible since version 5.0 of the plugin!
 
-* Include the API as a Maven dependency as explained in the [previous paragraph](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers#using-the-api).
+* Include the API as a Maven dependency as explained in the [previous paragraph](https://github.com/PyvesB/advanced-achievements/wiki/Developers#using-the-api).
 * Add a new class similar to the following in your project:
 ````java
 import org.bukkit.event.EventHandler;
@@ -104,7 +104,7 @@ softdepend: [AdvancedAchievements]
 Ensure you have a working version of the [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Java Development Kit).
 
 Fork the repository by clicking on the *Fork* icon on the top right of the page.  
-You can also simply clone or download it by going to the [main page](https://github.com/PyvesB/AdvancedAchievements).
+You can also simply clone or download it by going to the [main page](https://github.com/PyvesB/advanced-achievements).
 
 #### Eclipse
 
