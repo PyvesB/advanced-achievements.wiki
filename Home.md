@@ -1,5 +1,5 @@
 <p align="center">
-<img src ="https://github.com/PyvesB/AdvancedAchievements/blob/master/images/banner.png?raw=true" />
+<img src ="https://github.com/PyvesB//advanced-achievements/blob/master/images/banner.png?raw=true" />
 <br/>
 </p>
 <p align="center">
