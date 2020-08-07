@@ -22,7 +22,7 @@ All commands support TAB completion for their parameters. Simply press ↹ on yo
 |**/aach add _amount cat player_** | op | <ul><li>Increases a player's statistic by _amount_ for category _cat_.</li><li>This is mostly intended for the _Custom_ category, but can also be used for other categories (except _Connections_ and _Commands_).</li><li>Negative values for _amount_ are possible.</li><li>For categories that require sub-categories use a syntax similar to `Breaks.sand`.</li><li>Player must be online.</li><li>Also supports [selectors](https://minecraft.gamepedia.com/Commands#Target_selector_arguments) for the player parameter.</li></ul> |
 |**/aach reset _cat player_** | op | <ul><li>Deletes a player's statistics for achievement category _cat_ (use category name as specified in configuration or * to delete all statistics).</li><li>Does not reset the corresponding achievements from the same category.</li><li>For categories that require sub-categories use a syntax similar to `Breaks.sand`.</li><li>Player must be online.</li><li>Also supports [selectors](https://minecraft.gamepedia.com/Commands#Target_selector_arguments) for the player parameter.</li></ul> |
 |**/aach reload** | op | <ul><li>Reloads most of the plugin's configuration options.</li><li>Some parameters are not covered by this command, please verify the information and comments in _config.yml_.</li></ul> |
-|**/aach upgrade13** | op | <ul><li>Migrates part of the database when switching to Minecraft 1.13.</li><li>More information [here](https://github.com/PyvesB/AdvancedAchievements/wiki/Migrating-to-Minecraft-1.13).</li></ul> |
+|**/aach upgrade13** | op | <ul><li>Migrates part of the database when switching to Minecraft 1.13.</li><li>More information [here](https://github.com/PyvesB/advanced-achievements/wiki/Migrating-to-Minecraft-1.13).</li></ul> |
 
 
 ***
@@ -35,4 +35,4 @@ The following aliases can also be used instead of the standard **/aach**: **/aa*
 
 ### Permissions
 
-A complete list of permissions with their description can be found [here](https://github.com/PyvesB/AdvancedAchievements/blob/74a985929ceab1413c43e8117bcad22284919928/advanced-achievements-plugin/src/main/resources/plugin.yml#L15).
+A complete list of permissions with their description can be found [here](https://github.com/PyvesB/advanced-achievements/blob/74a985929ceab1413c43e8117bcad22284919928/advanced-achievements-plugin/src/main/resources/plugin.yml#L15).
