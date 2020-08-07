@@ -30,7 +30,7 @@ Note that when you create a new group of types with `|`, progress will start at 
 
 #### 4. Why do the items I specify for the achievements or rewards not work?
 
-Make sure you are using material names from [this page](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names). Please specify the names fully in lower-case. Metadata information is supported for the `Places`, `Crafts` and `Breaks` achievements; for instance `sand:1` is red sand for Minecraft versions prior to 1.13.
+Make sure you are using material names from [this page](https://github.com/PyvesB/advanced-achievements/wiki/Material-names). Please specify the names fully in lower-case. Metadata information is supported for the `Places`, `Crafts` and `Breaks` achievements; for instance `sand:1` is red sand for Minecraft versions prior to 1.13.
 
 #### 5. I have changed the Name parameter of an achievement, why do players who had previously received it no longer have it?
 
@@ -58,4 +58,4 @@ This has been requested quite a few times and unfortunately I will not be adding
 
 #### 10. Why isn't the dev responding to my messages?
 
-I am active on various websites, but tend to only reply to messages posted on GitHub, especially if you are lacking basic good manners (for instance saying "hello" or "thank you"). If you need help or want to make a request, please use the [issue tracker](https://github.com/PyvesB/AdvancedAchievements/issues), which serves as a centralised and organised place to provide efficient support.
+I am active on various websites, but tend to only reply to messages posted on GitHub, especially if you are lacking basic good manners (for instance saying "hello" or "thank you"). If you need help or want to make a request, please use the [issue tracker](https://github.com/PyvesB/advanced-achievements/issues), which serves as a centralised and organised place to provide efficient support.
