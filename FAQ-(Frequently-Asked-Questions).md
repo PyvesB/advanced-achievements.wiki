@@ -58,4 +58,4 @@ This has been requested quite a few times and unfortunately I will not be adding
 
 #### 10. Why isn't the dev responding to my messages?
 
-I am active on various websites, but tend to only reply to messages posted on GitHub, especially if you are lacking basic good manners (for instance saying "hello" or "thank you"). If you need help or want to make a request, please use the [issue tracker](https://github.com/PyvesB/advanced-achievements/issues), which serves as a centralised and organised place to provide efficient support.
+I am active on various websites, but tend to only reply to messages posted on GitHub, especially if you are lacking basic good manners (for instance saying "hello" or "thank you"). If you need help or want to make a request, please use the [issue tracker](https://github.com/PyvesB/advanced-achievements/issues), which serves as a centralised and organised place to provide efficient support. Make sure that you read the [contributing guidelines](https://github.com/PyvesB/advanced-achievements/blob/master/CONTRIBUTING.md) beforehand and that you use one of the issue templates available.
