@@ -1,9 +1,13 @@
-### Setting your own working copy of the project
+### Project setup
 
-Ensure you have a working version of the [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Java Development Kit).
+Fork the repository by clicking on the *Fork* icon on the top right of the page or simply clone it by running the `git clone https://github.com/PyvesB/advanced-achievements.git` in a terminal.
 
-Fork the repository by clicking on the *Fork* icon on the top right of the page.  
-You can also simply clone or download it by going to the [main page](https://github.com/PyvesB/advanced-achievements).
+#### Command line
+
+* Ensure you have Java (JDK 8 or more recent) and Maven installed.
+* Open a terminal in the location where you checked out the source code.
+* Run the `mvn clean package` command.
+* The plugin will be generated in the *target* folder.
 
 #### Eclipse
 
