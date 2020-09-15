@@ -1,4 +1,4 @@
-Fork the repository by clicking on the *Fork* icon on the top right of the page or simply clone it by running the `git clone https://github.com/PyvesB/advanced-achievements.git` in a terminal.
+Fork the repository by clicking on the *Fork* icon on the top right of the page or simply clone it by running the `git clone https://github.com/PyvesB/advanced-achievements.git` command in a terminal.
 
 #### Command line
 
