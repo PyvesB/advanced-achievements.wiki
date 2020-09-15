@@ -1,11 +1,3 @@
-### Project setup
-
-
-
-***
-
-### Implementing new categories
-
 Adding simple categories directly in Advanced Achievements is really easy and does not require advanced Java knowledge: it's mostly a matter of following the code that's already written!
 
 * Define a new category by adding a value to the `NormalAchievements.java` enum in the `com.hm.achievement.category` package. For instance:
