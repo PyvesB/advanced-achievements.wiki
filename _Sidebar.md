@@ -13,6 +13,6 @@ Wiki pages
 * [Migrating to Minecraft 1.13](https://github.com/PyvesB/AdvancedAchievements/wiki/Migrating-to-Minecraft-1.13)
 * [FAQ (Frequently Asked Questions)](https://github.com/PyvesB/AdvancedAchievements/wiki/FAQ-(Frequently-Asked-Questions))
 * [Developers](https://github.com/PyvesB/AdvancedAchievements/wiki/Developers)
-  * [Building the plugin](https://github.com/PyvesB/advanced-achievements/wiki/Building-the-plugin)
   * [API](https://github.com/PyvesB/AdvancedAchievements/wiki/API)
-  * [Modifying the plugin](https://github.com/PyvesB/advanced-achievements/wiki/Modifying-the-plugin)
+  * [Dev environment setup](https://github.com/PyvesB/advanced-achievements/wiki/Dev-environment-setup)
+  * [Adding new categories](https://github.com/PyvesB/advanced-achievements/wiki/Adding-new-categories)
