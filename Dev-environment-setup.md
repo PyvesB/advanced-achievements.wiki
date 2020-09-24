@@ -1,4 +1,4 @@
-Fork the repository by clicking on the *Fork* icon on the top right of the page or simply clone it by running `git clone https://github.com/PyvesB/advanced-achievements.git` in a terminal. You'll probably want to import the project in an IDE, below are the instructions for two of the most popular ones.
+Fork the repository by clicking on the *Fork* icon on the top right of the page or simply clone it by running `git clone https://github.com/PyvesB/advanced-achievements.git` in a terminal. Once you've completed the repository check out, you'll probably want to import the project in an IDE, below are the instructions for two of the most popular ones.
 
 #### Eclipse
 
