@@ -1,11 +1,4 @@
-Fork the repository by clicking on the *Fork* icon on the top right of the page or simply clone it by running the `git clone https://github.com/PyvesB/advanced-achievements.git` command in a terminal.
-
-#### Command line
-
-* Ensure you have Java (JDK 8 or more recent) and Maven installed.
-* Open a terminal in the location where you checked out the source code.
-* Run the `mvn clean package` command.
-* The plugin will be generated in the *target* folder.
+Fork the repository by clicking on the *Fork* icon on the top right of the page or simply clone it by running the `git clone https://github.com/PyvesB/advanced-achievements.git` command in a terminal. You'll probably want to import the project in an IDE, below are the instructions for two of the most popular ones.
 
 #### Eclipse
 
