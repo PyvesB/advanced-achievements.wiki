@@ -35,4 +35,7 @@ The following aliases can also be used instead of the standard **/aach**: **/aa*
 
 ### Permissions
 
-A complete list of permissions with their description can be found [here](https://github.com/PyvesB/advanced-achievements/blob/618c52e11473397cfd70268367c226ca8e524351/advanced-achievements-plugin/src/main/resources/plugin.yml#L15).
+Permissions and their description can be found [in plugin.yml](https://github.com/PyvesB/advanced-achievements/blob/master/advanced-achievements-plugin/src/main/resources/plugin.yml#L15). There are two kind of permissions:
+* static permissions, which are listed in that file.
+* dynamic permissions which are added at startup, as they depend on the achievements you've configured in _config.yml_. Pay special attention to the comments at the bottom of the file to understand how these are defined.
+ Pay special attention to the comments at the bottom of the file, as they describe some dynamic permission nodes that are added by the plugin 
