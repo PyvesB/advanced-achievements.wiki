@@ -1,6 +1,4 @@
-### Commands
-
-All commands support TAB completion for their parameters. Simply press ↹ on your keyboard to make your life easier!
+All commands support TAB completion for their parameters. Simply press ↹ on your keyboard to make your life easier! Note that the following aliases can also be used instead of the standard **/aach**: **/aa**, **/aachievements** and **/advancedachievements**.
 
 | Command | Default Permission | Description  |
 |:-------------:| :-----: | :-----|
@@ -23,19 +21,3 @@ All commands support TAB completion for their parameters. Simply press ↹ on yo
 |**/aach reset _cat player_** | op | <ul><li>Deletes a player's statistics for achievement category _cat_ (use category name as specified in configuration or * to delete all statistics).</li><li>Does not reset the corresponding achievements from the same category.</li><li>For categories that require sub-categories use a syntax similar to `Breaks.sand`.</li><li>Player must be online.</li><li>Also supports [selectors](https://minecraft.gamepedia.com/Commands#Target_selector_arguments) for the player parameter.</li></ul> |
 |**/aach reload** | op | <ul><li>Reloads most of the plugin's configuration options.</li><li>Some parameters are not covered by this command, please verify the information and comments in _config.yml_.</li></ul> |
 |**/aach upgrade13** | op | <ul><li>Migrates part of the database when switching to Minecraft 1.13.</li><li>More information [here](https://github.com/PyvesB/advanced-achievements/wiki/Migrating-to-Minecraft-1.13).</li></ul> |
-
-
-***
-
-### Aliases
-
-The following aliases can also be used instead of the standard **/aach**: **/aa**, **/aachievements** and **/advancedachievements**.
-
-***
-
-### Permissions
-
-Permissions and their description can be found [in plugin.yml](https://github.com/PyvesB/advanced-achievements/blob/master/advanced-achievements-plugin/src/main/resources/plugin.yml#L15). There are two kind of permissions:
-* static permissions, which are listed in that file.
-* dynamic permissions which are added at startup, as they depend on the achievements you've configured in _config.yml_. Pay special attention to the comments at the bottom of the file to understand how these are defined.
- Pay special attention to the comments at the bottom of the file, as they describe some dynamic permission nodes that are added by the plugin 
