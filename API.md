@@ -7,6 +7,8 @@ In your own plugin project, you might want to retrieve data from Advanced Achiev
   <id>jitpack.io</id>
   <url>https://jitpack.io</url>
 </repository>
+````
+````
 <dependency>
   <groupId>com.github.pyvesb</groupId>
   <artifactId>advanced-achievements</artifactId>
