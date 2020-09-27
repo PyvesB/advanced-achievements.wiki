@@ -1,32 +1,19 @@
 ### Using the API
 
-In your own plugin project, you might want to retrieve data from Advanced Achievements. Here is a table showing which versions of the API are compatible with which versions of the plugin:
-
-| API version | Plugin version |
-|:-:| :-: |
-| 1.6.0 | >= 6.4.0 |
-| 1.5.0 | 6.2.0 - 6.3.1 |
-| 1.4.0 - 14.4.1 | 5.15.0 - 6.1.3 |
-| 1.3.0 | 5.13.0 - 5.14.1 |
-| 1.2.0 | 5.12.0 - 5.12.5 |
-| 1.1.0 | 5.10.0 - 5.11.2 |
-| 1.0.0 | 5.8.0 - 5.9.3 |
-
-To integrate with the API, follow these steps:
+In your own plugin project, you might want to retrieve data from Advanced Achievements. To integrate with the API, follow these steps:
 * Add the following repository and dependency to your _pom.xml_:
 ````
 <repository>
-  <id>advanced-achievements-repo</id>
-  <url>https://raw.github.com/PyvesB/advanced-achievements/mvn-repo/</url>
+  <id>jitpack.io</id>
+  <url>https://jitpack.io</url>
 </repository>
 <dependency>
-  <groupId>com.hm.achievement</groupId>
-  <artifactId>advanced-achievements-api</artifactId>
-  <version>1.6.0</version>
-  <scope>provided</scope>
+  <groupId>com.github.pyvesb</groupId>
+  <artifactId>advanced-achievements</artifactId>
+  <version>VERSION</version>
 </dependency>
 ````
-You can alternatively simply include the full plugin file to the build path of your project, but that approach is not recommended.
+Replace `VERSION` with the latest release number visible [here](https://github.com/PyvesB/advanced-achievements/tags), (e.g. `6.4.0`). Note that unless there is a major version bump, newer versions of the plugin are expected to maintain compatibility with older API versions, so don't get worried if that number gets outdated when new plugin versions get released.
 * Add a piece of code similar to the following in your project:
 ````java
 import com.hm.achievement.api.AdvancedAchievementsAPI;
