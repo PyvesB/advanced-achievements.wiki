@@ -3,7 +3,8 @@ Wiki pages
 
 * [Home](https://github.com/PyvesB/AdvancedAchievements/wiki)
 * [Installation](https://github.com/PyvesB/AdvancedAchievements/wiki/Installation)
-* [Commands & permissions](https://github.com/PyvesB/AdvancedAchievements/wiki/Commands-and-permissions)
+* [Commands](https://github.com/PyvesB/AdvancedAchievements/wiki/Commands)
+* [Permissions](https://github.com/PyvesB/AdvancedAchievements/wiki/Permissions)
 * [Rewards](https://github.com/PyvesB/AdvancedAchievements/wiki/Rewards)
 * [Material names](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names)
 * [Entity names](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names)
