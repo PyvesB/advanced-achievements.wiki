@@ -15,7 +15,7 @@ In your own plugin project, you might want to retrieve data from Advanced Achiev
   <version>VERSION</version>
 </dependency>
 ````
-Replace `VERSION` with the latest release number visible [here](https://github.com/PyvesB/advanced-achievements/tags), (e.g. `6.4.0`). Note that unless there is a major version bump, newer versions of the plugin are expected to maintain compatibility with older API versions, so don't get worried if that number gets outdated when new plugin versions get released.
+Replace `VERSION` with the latest release number visible [here](https://github.com/PyvesB/advanced-achievements/tags), (e.g. `6.4.0`). Note that unless there is a major version bump, newer versions of the plugin are expected to maintain compatibility with older API versions, so don't get worried if that number gets outdated when new releases happen.
 * Add a piece of code similar to the following in your project:
 ````java
 import com.hm.achievement.api.AdvancedAchievementsAPI;
