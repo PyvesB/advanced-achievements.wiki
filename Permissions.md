@@ -1,0 +1,3 @@
+Permissions and their description can be found [in plugin.yml](https://github.com/PyvesB/advanced-achievements/blob/master/advanced-achievements-plugin/src/main/resources/plugin.yml#L15). There are two kind of permissions:
+* static permissions, which are listed in that file.
+* dynamic permissions which are added at startup, as they depend on the achievements you've configured in _config.yml_. Pay special attention to the comments at the bottom of that file to understand how these are defined.
