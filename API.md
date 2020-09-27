@@ -21,7 +21,7 @@ To integrate with the API, follow these steps:
 <dependency>
   <groupId>com.hm.achievement</groupId>
   <artifactId>advanced-achievements-api</artifactId>
-  <version>1.2.0</version>
+  <version>1.6.0</version>
   <scope>provided</scope>
 </dependency>
 ````
