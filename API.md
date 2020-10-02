@@ -13,6 +13,7 @@ In your own plugin project, you might want to retrieve data from Advanced Achiev
   <groupId>com.github.pyvesb</groupId>
   <artifactId>advanced-achievements</artifactId>
   <version>VERSION</version>
+  <scope>provided</scope>
 </dependency>
 ````
 Replace `VERSION` with the latest release number visible [here](https://github.com/PyvesB/advanced-achievements/tags), (e.g. `6.4.0`). Note that unless there is a major version bump, newer versions of the plugin are expected to maintain compatibility with older API versions, so don't get worried if that number gets outdated when new releases happen.
