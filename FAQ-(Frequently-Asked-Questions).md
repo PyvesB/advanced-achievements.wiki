@@ -6,7 +6,7 @@
 * `DisplayName`: used in books, in the list GUI and when receiving an achievement. If not found, `Name` will be used.
 * `Message`: used in books, in the list GUI and when receiving an achievement. This parameter is compulsory, and stored in the database when a player receives an achievement.
 * `Goal`: used in the list GUI when the achievement is not yet received, and in advancement descriptions. If not found, `Message` will be used.
-* `Type`: indicates the icon used in the list GUI, as defined by _AchievementNotStarted_, _AchievementStarted_ or _AchievementReceived_ in _gui.yml_.
+* `Type`: governs the icon used in the list GUI, as defined by _AchievementNotStarted_, _AchievementStarted_ or _AchievementReceived_ in _gui.yml_.
 
 #### 2. How can I hide a category in /aach list GUI?
 
