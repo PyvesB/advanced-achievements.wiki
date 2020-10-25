@@ -1,11 +1,12 @@
 ### General questions about the configuration
 
-#### 1. Name, DisplayName, Goal and Message, what's all this about?
+#### 1. Name, DisplayName, Goal, Message and Type, what's all this about?
 
 * `Name`: used by the database, and when you use the _/aach delete_ and _/aach check_ commands. Once set for an achievement, `Name` should never be changed. This parameter is compulsory and must be uniquely defined in the configuration. Only use lowercase letters, numbers, hyphens and underscores for this parameter.
 * `DisplayName`: used in books, in the list GUI and when receiving an achievement. If not found, `Name` will be used.
 * `Message`: used in books, in the list GUI and when receiving an achievement. This parameter is compulsory, and stored in the database when a player receives an achievement.
 * `Goal`: used in the list GUI when the achievement is not yet received, and in advancement descriptions. If not found, `Message` will be used.
+* `Type`: indicates the icon used in the list GUI, as defined by _AchievementNotStarted_, _AchievementStarted_ or _AchievementReceived_ in _gui.yml_.
 
 #### 2. How can I hide a category in /aach list GUI?
 
