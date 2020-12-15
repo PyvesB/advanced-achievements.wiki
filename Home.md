@@ -3,7 +3,8 @@
 <br/>
 </p>
 <p align="center">
-@@ -8,7 +6,6 @@
+<b>Welcome to the Advanced Achievements wiki!</b>
+</p>
 
 Please read the different pages listed in the sidebar on the right (skip _Developers_ if you aren't one), it will take you about 5 minutes to go through everything and will give you a lot of useful information about the plugin!
 
