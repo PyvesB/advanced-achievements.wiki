@@ -49,14 +49,19 @@ If you don't want the obfuscation effect, set `ObfuscateNotReceived` to false in
 
 When an achievement has not yet been received, the plugin automatically replaces any colours you have specified in your configuration (for instance the `Goal` parameter of an achievement) and displays texts in grey and italic. You can change the color with the `ListColorNotReceived` configuration parameter.
 
+#### 9. What's the difference between an achievement and an advancement?
+
+Whenever the word achievement is used in a configuration file or in any documentation, it refers to Advanced Achievements' own achievement system. Whenever the word advancement is used, it refers to the [Vanilla advancement system](https://minecraft.gamepedia.com/Advancement).
+
+
 ***
 
 ### Other
 
-#### 9. Can the dev add support for MCMMO or any other exotic plugin?
+#### 10. Can the dev add support for third-party plugin X?
 
-This has been requested quite a few times and unfortunately I will not be adding such features myself. These are not plugins I use, therefore I don't know anything about them and I wouldn't find it interesting to work with them. Nevertheless, feel free to open a pull request with your own implementation!
+The primary maintainer of the project, @PyvesB, will generally not add support for new third-party plugins himself. Nevertheless, feel free to open a pull request with your own implementation!
 
-#### 10. Why isn't the dev responding to my messages?
+#### 11. Why isn't the dev responding to my messages?
 
-I am active on various websites, but tend to only reply to messages posted on GitHub, especially if you are lacking basic good manners (for instance saying "hello" or "thank you"). If you need help or want to make a request, please use the [issue tracker](https://github.com/PyvesB/advanced-achievements/issues), which serves as a centralised and organised place to provide efficient support. Make sure that you read the [contributing guidelines](https://github.com/PyvesB/advanced-achievements/blob/master/CONTRIBUTING.md) beforehand and that you use one of the issue templates available.
+The easiest way to get a timely response is to reach out on GitHub. Other messages may get ignored, especially if you are lacking basic good manners (for instance saying "hello" or "thank you"). If you need help or want to make a request, please use the [issue tracker](https://github.com/PyvesB/advanced-achievements/issues), which serves as a centralised and organised place to provide efficient support. Make sure that you read the [contributing guidelines](https://github.com/PyvesB/advanced-achievements/blob/master/CONTRIBUTING.md) beforehand and that you use one of the issue templates available.
