@@ -25,34 +25,33 @@ Kills:
 ````
 Note that when you create a new group of types with `|`, progress will start at 0 regardless of existing player statistics for any of the types considered individually. Also, if ever you add/remove a type from the group, progress for this sub-category group will start back at 0 as well.
 
+#### 4. What's the difference between an achievement and an advancement?
+
+Whenever the word achievement is used in a configuration file or in any documentation, it refers to Advanced Achievements' own achievement system. Whenever the word advancement is used, it refers to the [Vanilla advancement system](https://minecraft.gamepedia.com/Advancement).
+
 ***
 
 ### Issues
 
-#### 4. Why do the items I specify for the achievements or rewards not work?
+#### 5. Why do the items I specify for the achievements or rewards not work?
 
 Make sure you are using material names from [this page](https://github.com/PyvesB/advanced-achievements/wiki/Material-names). Please specify the names fully in lower-case. Metadata information is supported for the `Places`, `Crafts` and `Breaks` achievements; for instance `sand:1` is red sand for Minecraft versions prior to 1.13.
 
-#### 5. I have changed the Name parameter of an achievement, why do players who had previously received it no longer have it?
+#### 6. I have changed the Name parameter of an achievement, why do players who had previously received it no longer have it?
 
 As only the names in _config.yml_ have changed, but not the ones in the database, you would have to also update the values in the database. More generally, you should only change `DisplayName`, `Message` and `Goal`, but not `Name`.
 
-#### 6. Why isn't MySQL/PostgreSQL working?
+#### 7. Why isn't MySQL/PostgreSQL working?
 
 Advanced Achievements with MySQL/PostgreSQL has been thoroughly tested and is used flawlessly by hundreds of servers on a daily basis. Please ensure that your database is correctly configured, that you have specified the correct username, password and address (which must include the database name). Also do one full restart of your server (`/aach reload` is not sufficient). If you still can't get it working, please send me your login information privately and I will send you back the correct configurations to insert in *config.yml*.
 
-#### 7. Why is everything messed up in the /aach list GUI?
+#### 8. Why is everything messed up in the /aach list GUI?
 
 If you don't want the obfuscation effect, set `ObfuscateNotReceived` to false in the configuration. Also, use `F3 + H` when playing to hide the extra information that appears when hovering over an object.
 
-#### 8. Why are achievement descriptions greyed out in the /aach list GUI?
+#### 9. Why are achievement descriptions greyed out in the /aach list GUI?
 
 When an achievement has not yet been received, the plugin automatically replaces any colours you have specified in your configuration (for instance the `Goal` parameter of an achievement) and displays texts in grey and italic. You can change the color with the `ListColorNotReceived` configuration parameter.
-
-#### 9. What's the difference between an achievement and an advancement?
-
-Whenever the word achievement is used in a configuration file or in any documentation, it refers to Advanced Achievements' own achievement system. Whenever the word advancement is used, it refers to the [Vanilla advancement system](https://minecraft.gamepedia.com/Advancement).
-
 
 ***
 
