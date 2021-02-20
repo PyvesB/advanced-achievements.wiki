@@ -16,7 +16,7 @@ Adding simple categories directly in Advanced Achievements is really easy and do
   @IntoSet
   abstract Reloadable bindEggsListener(EggsListener eggsListener);
   ````
-  Don't forget the `import` statement towards the top of the file, on [line 28](https://github.com/PyvesB/advanced-achievements/blob/master/advanced-achievements-plugin/src/main/java/com/hm/achievement/module/ReloadableModule.java#L28): `import com.hm.achievement.listener.statistics.EggsListener;`
+  Note the statement towards the top of the file, on [line 28](https://github.com/PyvesB/advanced-achievements/blob/master/advanced-achievements-plugin/src/main/java/com/hm/achievement/module/ReloadableModule.java#L28): `import com.hm.achievement.listener.statistics.EggsListener;`
 * Default permissions are configured in _plugin.yml_:
   * on [lines 197 to 199](https://github.com/PyvesB/advanced-achievements/blob/b7648c0865d41b04f7bfc8370c3eaae7932c01b3/advanced-achievements-plugin/src/main/resources/plugin.yml#L197), the permission for the `Eggs` category is defined:
     ````
