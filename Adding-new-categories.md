@@ -16,7 +16,7 @@ Adding simple categories directly in Advanced Achievements is really easy and do
   @IntoSet
   abstract Reloadable bindEggsListener(EggsListener eggsListener);
   ````
-  Note the statement towards the top of the file, on [line 28](https://github.com/PyvesB/advanced-achievements/blob/master/advanced-achievements-plugin/src/main/java/com/hm/achievement/module/ReloadableModule.java#L28): `import com.hm.achievement.listener.statistics.EggsListener;`
+  Note the statement on [line 28](https://github.com/PyvesB/advanced-achievements/blob/master/advanced-achievements-plugin/src/main/java/com/hm/achievement/module/ReloadableModule.java#L28): `import com.hm.achievement.listener.statistics.EggsListener;`
 * Default permissions are configured in _plugin.yml_:
   * on [lines 197 to 199](https://github.com/PyvesB/advanced-achievements/blob/b7648c0865d41b04f7bfc8370c3eaae7932c01b3/advanced-achievements-plugin/src/main/resources/plugin.yml#L197), the permission for the `Eggs` category is defined:
     ````
@@ -24,7 +24,7 @@ Adding simple categories directly in Advanced Achievements is really easy and do
     description: Allows egg statistics in database to increase.
     default: true
     ````
-  * on [line 107](https://github.com/PyvesB/advanced-achievements/blob/b7648c0865d41b04f7bfc8370c3eaae7932c01b3/advanced-achievements-plugin/src/main/resources/plugin.yml#L107), `achievement.count.eggs: true` ensures that any player who has the parent permission `achievement.count.*` will also have the eggs one.
+  * on [line 107](https://github.com/PyvesB/advanced-achievements/blob/b7648c0865d41b04f7bfc8370c3eaae7932c01b3/advanced-achievements-plugin/src/main/resources/plugin.yml#L107), `achievement.count.eggs: true` ensures that any player who has parent permission `achievement.count.*` will also have the eggs one.
 * The default category name displayed in the GUI is defined in _lang.yml_ on [line 160](https://github.com/PyvesB/advanced-achievements/blob/b7648c0865d41b04f7bfc8370c3eaae7932c01b3/advanced-achievements-plugin/src/main/resources/lang.yml#L160): `list-eggs: "Eggs Thrown"`
 * The default category item displayed in the GUI is defined in _gui.yml_ on [lines 68 and 69](https://github.com/PyvesB/advanced-achievements/blob/b7648c0865d41b04f7bfc8370c3eaae7932c01b3/advanced-achievements-plugin/src/main/resources/gui.yml#L68): 
   ````
