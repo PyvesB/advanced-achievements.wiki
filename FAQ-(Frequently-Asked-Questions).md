@@ -53,14 +53,18 @@ If you don't want the obfuscation effect, set `ObfuscateNotReceived` to false in
 
 When an achievement has not yet been received, the plugin automatically replaces any colours you have specified in your configuration (for instance the `Goal` parameter of an achievement) and displays texts in grey and italic. You can change the color with the `ListColorNotReceived` configuration parameter.
 
+#### 10. Why can players get items out of the /aach list GUI and why are received achievements suddenly reset?
+
+Have you used the `/reload` command by any chance? This command has been unsupported by Bukkit/Spigot for many years and should never be used. In particular, it will cause issues with Advanced Achievements. Similarly, any command or plugin that causes other plugins to be disabled and re-enable on a running server should be avoided. Fully stop and restart your server, or use the built-in `/aach reload`.
+
 ***
 
 ### Other
 
-#### 10. Can the dev add support for third-party plugin X?
+#### 11. Can the dev add support for third-party plugin X?
 
 The primary maintainer of the project, @PyvesB, will generally not add support for new third-party plugins himself. Nevertheless, feel free to open a pull request with your own implementation!
 
-#### 11. Why isn't the dev responding to my messages?
+#### 12. Why isn't the dev responding to my messages?
 
 The easiest way to get a timely response is to reach out on GitHub. Other messages may get ignored, especially if you are lacking basic good manners (for instance saying "hello" or "thank you"). If you need help or want to make a request, please use the [issue tracker](https://github.com/PyvesB/advanced-achievements/issues), which serves as a centralised and organised place to provide efficient support. Make sure that you read the [contributing guidelines](https://github.com/PyvesB/advanced-achievements/blob/master/CONTRIBUTING.md) beforehand and that you use one of the issue templates available.
