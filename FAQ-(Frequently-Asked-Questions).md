@@ -27,7 +27,7 @@ Note that when you create a new group of types with `|`, progress will start at 
 
 #### 4. What's the difference between an achievement and an advancement?
 
-Whenever the word achievement is used in a configuration file or in any documentation, it refers to Advanced Achievements' own achievement system. Whenever the word advancement is used, it refers to the [Vanilla advancement system](https://minecraft.gamepedia.com/Advancement). [Vanilla achievements](https://minecraft.gamepedia.com/Achievement/Java_Edition) are a legacy system for old Minecraft versions from the 2011-2016 era; there is no integration with Advanced Achievements.
+Whenever the word achievement is used in a configuration file or in any documentation, it refers to Advanced Achievements' own achievement system. Whenever the word advancement is used, it refers to the [Vanilla advancement system](https://minecraft.gamepedia.com/Advancement). The [Vanilla achievement system](https://minecraft.gamepedia.com/Achievement/Java_Edition) is a legacy system for old Minecraft versions from the 2011-2016 era; there is no integration with Advanced Achievements.
 
 ***
 
