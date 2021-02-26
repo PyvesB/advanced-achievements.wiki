@@ -55,7 +55,7 @@ When an achievement has not yet been received, the plugin automatically replaces
 
 #### 10. Why can players get items out of the /aach list GUI and why are received achievements suddenly reset?
 
-Have you used the `/reload` command by any chance? This command has been unsupported by Bukkit/Spigot for many years and should never be used. In particular, it will cause issues with Advanced Achievements. Similarly, any command or plugin that causes other plugins to be disabled and re-enable on a running server should be avoided. Fully stop and restart your server, or use the built-in `/aach reload`.
+Have you used the `/reload` command by any chance? This command has been unsupported by Bukkit/Spigot for many years and should never be used. In particular, it will cause issues with Advanced Achievements. Similarly, any command that causes other plugins to be disabled and re-enabled on a running server must be avoided. Fully stop and restart your server, or use the built-in `/aach reload`.
 
 ***
 
