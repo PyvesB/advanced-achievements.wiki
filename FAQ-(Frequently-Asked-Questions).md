@@ -10,7 +10,7 @@
 
 #### 2. How can I hide a category in /aach list GUI?
 
-Simply set its name to "" in _lang.yml_. This will not disable the achievement at a global level.
+Simply set its name to `""` in _lang.yml_. This will not disable the achievement at a global level.
 
 #### 3. How can I track multiple types for categories with sub-categories (_Places_, _Kills_, _TargetsShot_, _Breaks_, _Crafts_, _Breeding_, _PlayerCommands_, _JobsReborn_)?
 
