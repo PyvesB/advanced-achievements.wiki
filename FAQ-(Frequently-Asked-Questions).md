@@ -2,7 +2,7 @@
 
 #### 1. Name, DisplayName, Goal, Message and Type, what's all this about?
 
-* `Name`: used by the database and when running the `/aach delete` and `/aach check` commands. Once set for an achievement, `Name` should never be changed. This parameter must be present and must be uniquely defined in the configuration. Only use lowercase letters, numbers, hyphens and underscores for this parameter. Note that you don't need to follow any specific format; the default configuration uses helpful values such as `eggs_1000`, but all the plugin really cares about is that it's a unique set of characters.
+* `Name`: used by the database and when running the `/aach delete` and `/aach check` commands. Once set for an achievement, `Name` should never be changed. This parameter must be present and must be uniquely defined in the configuration. Only use lowercase letters, numbers, hyphens and underscores for this parameter. Note that you don't need to follow any specific format; the default configuration uses helpful values such as `eggs_1000`, but all the plugin really cares about is that it's a unique identifier.
 * `DisplayName`: used in books, in the list GUI and when receiving an achievement. If not found, `Name` will be used.
 * `Message`: used in books, in the list GUI and when receiving an achievement. This parameter must be present.
 * `Goal`: used in the list GUI when the achievement is not yet received, and in advancement descriptions. If not found, `Message` will be used.
