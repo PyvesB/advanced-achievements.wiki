@@ -9,7 +9,6 @@ Wiki pages
 * [Material names](https://github.com/PyvesB/AdvancedAchievements/wiki/Material-names)
 * [Entity names](https://github.com/PyvesB/AdvancedAchievements/wiki/Entity-names)
 * [Sound names](https://github.com/PyvesB/AdvancedAchievements/wiki/Sound-names)
-* [Placeholders](https://github.com/PyvesB/AdvancedAchievements/wiki/Placeholders)
 * [Updating the plugin](https://github.com/PyvesB/AdvancedAchievements/wiki/Updating-the-plugin)
 * [Migrating to Minecraft 1.13](https://github.com/PyvesB/AdvancedAchievements/wiki/Migrating-to-Minecraft-1.13)
 * [FAQ (Frequently Asked Questions)](https://github.com/PyvesB/AdvancedAchievements/wiki/FAQ-(Frequently-Asked-Questions))
