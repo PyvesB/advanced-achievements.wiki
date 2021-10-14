@@ -21,8 +21,8 @@ Adding simple categories directly in Advanced Achievements is really easy and do
   * on [lines 197 to 199](https://github.com/PyvesB/advanced-achievements/blob/b7648c0865d41b04f7bfc8370c3eaae7932c01b3/advanced-achievements-plugin/src/main/resources/plugin.yml#L197), the permission for the `Eggs` category is defined:
     ````
     achievement.count.eggs:
-    description: Allows egg statistics in database to increase.
-    default: true
+      description: Allows egg statistics in database to increase.
+      default: true
     ````
   * on [line 107](https://github.com/PyvesB/advanced-achievements/blob/b7648c0865d41b04f7bfc8370c3eaae7932c01b3/advanced-achievements-plugin/src/main/resources/plugin.yml#L107), `achievement.count.eggs: true` ensures that any player who has parent permission `achievement.count.*` will also have the eggs one.
 * The default category name displayed in the GUI is defined in _lang.yml_ on [line 160](https://github.com/PyvesB/advanced-achievements/blob/b7648c0865d41b04f7bfc8370c3eaae7932c01b3/advanced-achievements-plugin/src/main/resources/lang.yml#L160): `list-eggs: "Eggs Thrown"`
